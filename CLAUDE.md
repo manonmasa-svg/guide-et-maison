@@ -80,7 +80,7 @@ Ce repo ne contient pas de site. Il contient les **instructions et templates** p
 - **Type dans le reseau** : B (mutualise), thematique maison et equipement B2C. Objectif vente de liens et mentions
 - **Description (FR)** : Guides d'achat et comparatifs pour bien équiper sa maison : literie, électroménager, mobilier et rénovation énergétique.
 - **Description (EN)** : Buying guides and comparisons to equip your home: bedding, home appliances, furniture and energy renovation.
-- **URL** : provisoire `https://manonmasa-svg.github.io/guide-et-maison/` (domaine vise `guideetmaison.fr`, non achete au 30 novembre 2026). Au passage au domaine : changer `baseURL` dans `hugo.toml`, les URLs de `static/robots.txt` et `static/llms.txt`, ajouter `static/CNAME`
+- **URL** : en ligne depuis le 30 novembre 2026 sur `https://manonmasa-svg.github.io/guide-et-maison/` (provisoire), repo `https://github.com/manonmasa-svg/guide-et-maison`, deploiement auto a chaque push sur `main` (domaine vise `guideetmaison.fr`, non achete au 30 novembre 2026). Au passage au domaine : changer `baseURL` dans `hugo.toml`, les URLs de `static/robots.txt` et `static/llms.txt`, ajouter `static/CNAME`
 - **Style** : magazine deco, inspire d'Elle Deco, Marie Claire Maison et Cote Maison (fond blanc, noir profond, lin chaud, accent terracotta, filets fins, angles droits)
 - **Couleurs** : texte/primaire #1C1B19, fond #FFFFFF, fond alterne (lin) #F6F1EA, accent terracotta #A44A2F, texte secondaire #5E5852, bordures #E4DDD3
 - **Polices** : Playfair Display (titres), Source Serif 4 (texte), Jost (interface, menus, meta)
