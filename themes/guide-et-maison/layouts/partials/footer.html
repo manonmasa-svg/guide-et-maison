@@ -27,7 +27,15 @@
             </div>
         </div>
         <div class="footer-bottom">
-            <p>&copy; {{ now.Year }} {{ site.Title }}. {{ T "allRights" }}</p>
+            <p class="footer-copy">&copy; {{ now.Year }} <span translate="no">{{ site.Title }}</span>. {{ T "allRights" }}</p>
+            <nav class="footer-legal" aria-label="{{ T "legalNav" }}">
+                <ul>
+                    {{- range site.Menus.legal }}
+                    <li><a href="{{ .URL }}">{{ .Name }}</a></li>
+                    {{- end }}
+                </ul>
+            </nav>
+            <p class="footer-disclaimer">{{ T "footerDisclaimer" }}</p>
         </div>
     </div>
 </footer>

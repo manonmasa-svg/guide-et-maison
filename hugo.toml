@@ -143,31 +143,73 @@ enableRobotsTXT = false
   pageRef = "/blog"
   weight = 99
 
-# Menu pied de page (pages statiques)
+# Menu pied de page : informations (colonne)
 [[languages.fr.menus.footer]]
   name = "À propos"
   pageRef = "/a-propos"
   weight = 1
 [[languages.fr.menus.footer]]
-  name = "Contact"
-  pageRef = "/contact"
+  name = "Ligne éditoriale"
+  pageRef = "/ligne-editoriale"
   weight = 2
 [[languages.fr.menus.footer]]
-  name = "Plan du site"
-  pageRef = "/plan-du-site"
+  name = "Contact"
+  pageRef = "/contact"
   weight = 3
 [[languages.en.menus.footer]]
   name = "About"
   pageRef = "/about"
   weight = 1
 [[languages.en.menus.footer]]
-  name = "Contact"
-  pageRef = "/contact"
+  name = "Editorial policy"
+  pageRef = "/editorial-policy"
   weight = 2
 [[languages.en.menus.footer]]
+  name = "Contact"
+  pageRef = "/contact"
+  weight = 3
+
+# Menu legal (ligne du bas du pied de page), meme structure que Parole de RH et Club Digital
+[[languages.fr.menus.legal]]
+  name = "Mentions légales"
+  pageRef = "/mentions-legales"
+  weight = 1
+[[languages.fr.menus.legal]]
+  name = "Politique de confidentialité"
+  pageRef = "/politique-de-confidentialite"
+  weight = 2
+[[languages.fr.menus.legal]]
+  name = "Conditions d'utilisation"
+  pageRef = "/conditions-utilisation"
+  weight = 3
+[[languages.fr.menus.legal]]
+  name = "Cookies"
+  pageRef = "/cookies"
+  weight = 4
+[[languages.fr.menus.legal]]
+  name = "Plan du site"
+  pageRef = "/plan-du-site"
+  weight = 5
+[[languages.en.menus.legal]]
+  name = "Legal notice"
+  pageRef = "/legal-notice"
+  weight = 1
+[[languages.en.menus.legal]]
+  name = "Privacy policy"
+  pageRef = "/privacy-policy"
+  weight = 2
+[[languages.en.menus.legal]]
+  name = "Terms of use"
+  pageRef = "/terms-of-use"
+  weight = 3
+[[languages.en.menus.legal]]
+  name = "Cookies"
+  pageRef = "/cookies"
+  weight = 4
+[[languages.en.menus.legal]]
   name = "Site map"
   pageRef = "/site-map"
-  weight = 3
+  weight = 5
 
 [params]
   default_og_image = "/images/og-default.png"

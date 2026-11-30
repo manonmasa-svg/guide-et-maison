@@ -29,7 +29,7 @@ Every piece of content follows the same principles:
 
 ## Partnerships
 
-Some articles may mention brands with which Guide et Maison has a commercial relationship. This does not change the comparison criteria stated in the article.
+Guide et Maison may work with brands. Any content published under a partnership is labelled as such, and a partnership with a brand is disclosed in every comparison in which that brand appears. This does not change the comparison criteria stated in the article. The full rules are set out in the [editorial policy]({{< relref "editorial-policy" >}}).
 
 ## Contact us
 

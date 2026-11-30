@@ -29,7 +29,7 @@ Chaque contenu suit les mêmes principes :
 
 ## Partenariats
 
-Certains articles peuvent citer des marques avec lesquelles Guide et Maison entretient une relation commerciale. Cela ne modifie pas les critères de comparaison annoncés dans l'article.
+Guide et Maison peut travailler avec des marques. Tout contenu publié dans le cadre d'un partenariat est signalé comme tel, et un partenariat avec une marque est indiqué dans chaque comparatif où cette marque figure. Cela ne modifie pas les critères de comparaison annoncés dans l'article. Les règles complètes figurent dans la [ligne éditoriale]({{< relref "ligne-editoriale" >}}).
 
 ## Nous contacter
 
