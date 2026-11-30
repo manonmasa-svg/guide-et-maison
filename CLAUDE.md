@@ -98,9 +98,9 @@ Ce repo ne contient pas de site. Il contient les **instructions et templates** p
 - Menus definis avec `pageRef` (resolution automatique du sous-chemin et de la langue)
 - Liens internes dans les articles : toujours `{{< relref "blog/slug" >}}`, jamais d'URL en dur (le sous-chemin `/guide-et-maison/` disparaitra avec le domaine). Un relref casse fait echouer le build
 - Textes d'interface traduits dans `themes/guide-et-maison/i18n/fr.toml` et `en.toml`
-- Article en plusieurs rubriques possible (`categories: ["Comparatifs", "Literie"]`), la premiere sert au fil d'Ariane
+- Article en plusieurs rubriques possible, la premiere sert au fil d'Ariane. La rubrique Comparatifs / Comparisons est vide depuis le 30 novembre 2026 (les 2 articles de methode ont ete deplaces dans Literie et Electromenager) : elle est reservee aux vrais comparatifs de marques que Manon va creer
 - Avatars auteurs absents : le template affiche une pastille avec l'initiale tant que `static/images/authors/[id].webp` n'existe pas
-- Images hero : `.claude/scripts/fetch-image.sh` ne fonctionne pas sur ce poste (il depend de `python3`, non installe, et `cwebp` est absent). Les images du 30 novembre 2026 ont ete recuperees en PowerShell avec la meme API Openverse et les memes filtres de licence. Credit FR "Photo par ...", credit EN "Photo by ..."
+- Images hero : source Unsplash depuis le 30 novembre 2026 (demande de Manon, rendu magazine), meme methode que Club Digital. Uniquement les photos "Licence Unsplash" gratuites (verifier la page de la photo, exclure Unsplash+). Recherche dans le navigateur sur unsplash.com, telechargement de la photo via le CDN images.unsplash.com (le lien /download et l API interne napi sont refuses hors navigateur), recadrage 1600x900 JPEG qualite 82 dans `static/images/blog/[slug-fr].jpg`. Credit FR "Photo : [photographe], Unsplash (recadree)", EN "Photo: [photographer], Unsplash (cropped)". Eviter : logos de marque lisibles (site qui vend des mentions), rendus 3D ou IA (ex. comptes Spacejoy), personnes. Les mentions legales et CGU FR/EN citent uniquement la licence Unsplash : si une autre source d image est utilisee, mettre ces 4 pages a jour. `fetch-image.sh` (Openverse) ne fonctionne pas sur ce poste (python3 et cwebp absents)
 
 ## Suivi des publications (MEMORY.md)
 

@@ -8,8 +8,8 @@ categories: ["Furniture and Decor"]
 tags: ["small living room", "interior layout", "decor", "small spaces"]
 author: "claire-beaumont"
 image: "/images/blog/amenager-un-petit-salon.jpg"
-imageAlt: "Small living room with pale walls, a white sofa and green cushions"
-imageCredit: "Photo by reiner.kraft via Flickr (CC BY 2.0)"
+imageAlt: "Small living room with a sage green sofa, orange cushions and plants"
+imageCredit: "Photo: Yehleen gaffney, Unsplash (cropped)"
 faq:
   - question: "How do you furnish a small living room?"
     answer: "To furnish a small living room, start by defining how the room is used and where people walk, then choose furniture scaled to the space: a compact sofa, nesting tables, wall-mounted storage. Natural light, pale colours and mirrors help make the room look bigger."

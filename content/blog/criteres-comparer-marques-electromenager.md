@@ -4,12 +4,12 @@ translationKey: "comparer-marques-electromenager"
 date: 2026-11-30
 lastmod: 2026-11-30
 description: "Comparer des marques d'électroménager : efficacité énergétique, réparabilité, pièces détachées, garantie et SAV. La grille de comparaison."
-categories: ["Comparatifs", "Électroménager"]
+categories: ["Électroménager"]
 tags: ["comparatif", "marques d'électroménager", "réparabilité", "méthode"]
 author: "claire-beaumont"
 image: "/images/blog/criteres-comparer-marques-electromenager.jpg"
-imageAlt: "Four encastré et réfrigérateur en inox dans une cuisine moderne"
-imageCredit: "Photo par jm3 via Flickr (CC BY-SA 2.0)"
+imageAlt: "Cuisine blanche et bois avec îlot central et suspensions"
+imageCredit: "Photo : GoodLifeConstruction, Unsplash (recadrée)"
 faq:
   - question: "Comment comparer des marques d'électroménager ?"
     answer: "Pour comparer des marques d'électroménager, on compare des appareils de même catégorie et de capacité proche, puis on applique une grille commune : classe énergétique et consommation, indice de réparabilité lorsqu'il existe, disponibilité annoncée des pièces détachées, durée et conditions de garantie, organisation du service après-vente. Chaque donnée se vérifie sur les pages officielles de la marque ou du vendeur."

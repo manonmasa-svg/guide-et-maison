@@ -2206,3 +2206,6 @@ h1, h2, h3 { text-wrap: balance; }
 @media (max-width: 480px) {
     .site-logo { font-size: 1.45rem; }
 }
+
+/* Rubrique sans article */
+.list-empty { text-align: center; font-family: var(--font-ui); color: var(--text-light); padding: 2rem 0 3rem; }

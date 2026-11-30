@@ -7,7 +7,7 @@
         {{- end }}
         <h1>{{ .Title }}</h1>
         {{ with .Description }}<p class="list-description">{{ . }}</p>{{ end }}
-        {{- if ne .Kind "taxonomy" }}
+        {{- if and (ne .Kind "taxonomy") .RegularPagesRecursive }}
         <span class="list-count">{{ T "articleCount" (len .RegularPagesRecursive) }}</span>
         {{- end }}
     </div>
@@ -26,11 +26,15 @@
             {{- end }}
         </div>
         {{- else }}
+        {{- with .RegularPagesRecursive }}
         <div class="articles-list">
-            {{- range .RegularPagesRecursive.ByDate.Reverse }}
+            {{- range .ByDate.Reverse }}
             {{ partial "article-card.html" (dict "page" . "class" "article-card article-card-horizontal") }}
             {{- end }}
         </div>
+        {{- else }}
+        <p class="list-empty">{{ T "emptySection" }}</p>
+        {{- end }}
         {{- end }}
     </div>
 </section>

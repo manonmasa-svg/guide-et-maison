@@ -8,8 +8,8 @@ categories: ["Électroménager"]
 tags: ["lave-linge", "électroménager", "buanderie", "guide d'achat"]
 author: "claire-beaumont"
 image: "/images/blog/choisir-son-lave-linge.jpg"
-imageAlt: "Tambour d'un lave-linge hublot rempli de linge"
-imageCredit: "Photo par dejankrsmanovic via Flickr (CC BY 2.0)"
+imageAlt: "Lave-linge hublot blanc installé dans un placard buanderie"
+imageCredit: "Photo : Annie Spratt, Unsplash (recadrée)"
 faq:
   - question: "Comment choisir son lave-linge ?"
     answer: "Pour choisir son lave-linge, on définit d'abord le format compatible avec l'emplacement (hublot ou top), puis la capacité adaptée à la taille du foyer. On compare ensuite la classe énergétique, la vitesse d'essorage, le niveau sonore et les programmes utiles. La garantie, le service après-vente et la disponibilité des pièces détachées complètent le choix."

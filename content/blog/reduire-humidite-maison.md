@@ -8,8 +8,8 @@ categories: ["Conseils Maison"]
 tags: ["humidité", "ventilation", "condensation", "entretien de la maison"]
 author: "claire-beaumont"
 image: "/images/blog/reduire-humidite-maison.jpg"
-imageAlt: "Gouttes de condensation sur une vitre la nuit"
-imageCredit: "Photo par Digital Sextant via Flickr (CC BY 2.0)"
+imageAlt: "Condensation sur les carreaux d'une fenêtre en hiver"
+imageCredit: "Photo : Ozgu Ozden, Unsplash (recadrée)"
 faq:
   - question: "Comment réduire l'humidité dans la maison ?"
     answer: "Pour réduire l'humidité dans la maison, on aère chaque jour, on vérifie que la ventilation (VMC ou grilles d'aération) fonctionne et n'est pas obstruée, on limite la vapeur produite à l'intérieur (couvercles sur les casseroles, hotte, séchage du linge à l'extérieur ou dans une pièce ventilée) et on chauffe de façon régulière. Si l'humidité vient d'une infiltration ou de remontées capillaires, il faut traiter la cause par des travaux."

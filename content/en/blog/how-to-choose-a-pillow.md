@@ -7,9 +7,9 @@ description: "How to choose a pillow: shape, filling, loft and firmness dependin
 categories: ["Bedding"]
 tags: ["pillow", "bedding", "sleep", "buying guide"]
 author: "claire-beaumont"
-image: "/images/blog/bien-choisir-son-oreiller.webp"
-imageAlt: "Grey and white striped pillows on a bed with white sheets"
-imageCredit: "Photo via Rawpixel (CC0 1.0)"
+image: "/images/blog/bien-choisir-son-oreiller.jpg"
+imageAlt: "White pillows on a bed with a wooden headboard and a lamp"
+imageCredit: "Photo: Kin Shing Lai, Unsplash (cropped)"
 faq:
   - question: "How do you choose a pillow?"
     answer: "To choose a pillow, start from your sleeping position: it determines the loft and firmness needed to keep the neck aligned with the spine. Then choose the filling (synthetic, feather and down, foam, latex) based on comfort preferences, any allergies and the care you are prepared to give it."

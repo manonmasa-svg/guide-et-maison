@@ -41,7 +41,7 @@ Guide et Maison may enter into partnerships with brands, retailers or other play
 
 Texts published on Guide et Maison are the property of the publisher, unless stated otherwise. Reproducing them without permission is prohibited, except for short quotes accompanied by a link to the original page.
 
-Photographs are published under a free licence. The author's name and the licence appear below each image.
+Photographs come from Unsplash and are used under the [Unsplash License](https://unsplash.com/license). The photographer's name appears below each image.
 
 ## Links to other websites
 

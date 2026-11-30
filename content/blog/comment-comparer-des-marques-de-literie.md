@@ -4,12 +4,12 @@ translationKey: "comparer-marques-literie"
 date: 2026-11-30
 lastmod: 2026-11-30
 description: "Comparer des marques de literie : gamme, matériaux, période d'essai, garantie, livraison et retours. La méthode pour un comparatif fiable."
-categories: ["Comparatifs", "Literie"]
+categories: ["Literie"]
 tags: ["comparatif", "marques de literie", "matelas", "méthode"]
 author: "claire-beaumont"
 image: "/images/blog/comment-comparer-des-marques-de-literie.jpg"
-imageAlt: "Lit fait avec linge de lit en lin et coussins dans une chambre claire"
-imageCredit: "Photo par Didriks via Flickr (CC BY 2.0)"
+imageAlt: "Chambre avec mur vert à motifs, lit blanc et plaid vert"
+imageCredit: "Photo : Lotus Design N Print, Unsplash (recadrée)"
 faq:
   - question: "Comment comparer des marques de literie ?"
     answer: "Pour comparer des marques de literie, on applique la même grille à chacune : étendue de la gamme, matériaux et technologies, période d'essai, durée et exclusions de la garantie, conditions de livraison et de retour, et origine de fabrication lorsqu'elle est déclarée. Chaque information se vérifie sur les pages officielles de la marque, à une date donnée."

@@ -8,8 +8,8 @@ categories: ["Energy renovation"]
 tags: ["DPE", "energy renovation", "energy rating", "housing"]
 author: "claire-beaumont"
 image: "/images/blog/comprendre-le-dpe.jpg"
-imageAlt: "Recent residential houses with pale facades and grey roofs"
-imageCredit: "Photo by USACE Europe District via Flickr (CC BY 2.0)"
+imageAlt: "Detached timber house lit up at dusk"
+imageCredit: "Photo: vu anh, Unsplash (cropped)"
 faq:
   - question: "What is the French DPE and how do you understand it?"
     answer: "The DPE (diagnostic de performance énergétique) is the French energy performance diagnosis. It assesses a home's energy consumption and greenhouse gas emissions, rates the home from A (very efficient) to G (very inefficient) and includes recommended works. It is mandatory in France when a home is sold or rented out."

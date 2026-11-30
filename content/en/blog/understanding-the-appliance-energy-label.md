@@ -8,8 +8,8 @@ categories: ["Home appliances"]
 tags: ["energy label", "home appliances", "energy use", "buying guide"]
 author: "claire-beaumont"
 image: "/images/blog/comprendre-etiquette-energie-electromenager.jpg"
-imageAlt: "Kitchen fitted with a fridge, a cooker and a sink"
-imageCredit: "Photo by Wonderlane via Flickr (CC BY 2.0)"
+imageAlt: "White kitchen with a built-in oven and microwave and a marble worktop"
+imageCredit: "Photo: Jason Briscoe, Unsplash (cropped)"
 faq:
   - question: "How do you read the energy label on a home appliance?"
     answer: "The European energy label rates the appliance from A (most efficient) to G (least efficient), shows its reference energy consumption and category-specific information such as capacity or noise level. A QR code links to the product's entry in the European EPREL database. To compare two appliances, compare models of the same category and similar capacity."

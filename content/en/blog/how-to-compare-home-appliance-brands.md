@@ -4,12 +4,12 @@ translationKey: "comparer-marques-electromenager"
 date: 2026-11-30
 lastmod: 2026-11-30
 description: "How to compare home appliance brands: energy efficiency, repairability, spare parts, warranty and after-sales service. The framework."
-categories: ["Comparisons", "Home appliances"]
+categories: ["Home appliances"]
 tags: ["comparison", "home appliance brands", "repairability", "method"]
 author: "claire-beaumont"
 image: "/images/blog/criteres-comparer-marques-electromenager.jpg"
-imageAlt: "Built-in oven and stainless steel fridge in a modern kitchen"
-imageCredit: "Photo by jm3 via Flickr (CC BY-SA 2.0)"
+imageAlt: "White and wood kitchen with a central island and pendant lights"
+imageCredit: "Photo: GoodLifeConstruction, Unsplash (cropped)"
 faq:
   - question: "How do you compare home appliance brands?"
     answer: "To compare home appliance brands, compare appliances of the same category and similar capacity, then apply a common framework: energy class and consumption, repairability score where one exists, stated spare parts availability, warranty length and terms, and how after-sales service is organised. Each data point is checked on the brand's or seller's official pages."

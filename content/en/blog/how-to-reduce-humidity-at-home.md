@@ -8,8 +8,8 @@ categories: ["Home tips"]
 tags: ["humidity", "ventilation", "condensation", "home maintenance"]
 author: "claire-beaumont"
 image: "/images/blog/reduire-humidite-maison.jpg"
-imageAlt: "Condensation droplets on a window pane at night"
-imageCredit: "Photo by Digital Sextant via Flickr (CC BY 2.0)"
+imageAlt: "Condensation on window panes in winter"
+imageCredit: "Photo: Ozgu Ozden, Unsplash (cropped)"
 faq:
   - question: "How do you reduce humidity at home?"
     answer: "To reduce humidity at home, air the rooms every day, make sure ventilation (mechanical ventilation or air vents) works and is not blocked, limit steam produced indoors (lids on pans, cooker hood, drying laundry outside or in a ventilated room) and heat the home steadily. If the moisture comes from a leak or rising damp, the cause must be fixed through repairs."

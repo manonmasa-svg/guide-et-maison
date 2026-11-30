@@ -8,8 +8,8 @@ categories: ["Mobilier et Décoration"]
 tags: ["petit salon", "aménagement", "décoration", "petits espaces"]
 author: "claire-beaumont"
 image: "/images/blog/amenager-un-petit-salon.jpg"
-imageAlt: "Petit salon aux murs clairs avec un canapé blanc et des coussins verts"
-imageCredit: "Photo par reiner.kraft via Flickr (CC BY 2.0)"
+imageAlt: "Petit salon avec un canapé vert sauge, des coussins orange et des plantes"
+imageCredit: "Photo : Yehleen gaffney, Unsplash (recadrée)"
 faq:
   - question: "Comment aménager un petit salon ?"
     answer: "Pour aménager un petit salon, on commence par définir les usages de la pièce et les zones de circulation, puis on choisit un mobilier à l'échelle de l'espace : canapé compact, tables gigognes, rangements en hauteur. La lumière naturelle, les couleurs claires et les miroirs aident à agrandir visuellement la pièce."

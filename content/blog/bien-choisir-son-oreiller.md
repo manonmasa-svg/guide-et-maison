@@ -7,9 +7,9 @@ description: "Bien choisir son oreiller : forme, garnissage, hauteur et fermeté
 categories: ["Literie"]
 tags: ["oreiller", "literie", "sommeil", "guide d'achat"]
 author: "claire-beaumont"
-image: "/images/blog/bien-choisir-son-oreiller.webp"
-imageAlt: "Oreillers rayés gris et blancs posés sur un lit aux draps blancs"
-imageCredit: "Photo via Rawpixel (CC0 1.0)"
+image: "/images/blog/bien-choisir-son-oreiller.jpg"
+imageAlt: "Oreillers blancs sur un lit avec une tête de lit en bois et une lampe"
+imageCredit: "Photo : Kin Shing Lai, Unsplash (recadrée)"
 faq:
   - question: "Comment bien choisir son oreiller ?"
     answer: "Pour bien choisir son oreiller, on part de sa position de sommeil : elle détermine la hauteur et la fermeté nécessaires pour garder la nuque dans l'alignement de la colonne. On choisit ensuite le garnissage (synthétique, plumes et duvet, mousse, latex) selon ses préférences de confort, ses éventuelles allergies et l'entretien souhaité."

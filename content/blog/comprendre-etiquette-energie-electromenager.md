@@ -8,8 +8,8 @@ categories: ["Électroménager"]
 tags: ["étiquette énergie", "électroménager", "consommation", "guide d'achat"]
 author: "claire-beaumont"
 image: "/images/blog/comprendre-etiquette-energie-electromenager.jpg"
-imageAlt: "Cuisine équipée d'un réfrigérateur, d'une cuisinière et d'un évier"
-imageCredit: "Photo par Wonderlane via Flickr (CC BY 2.0)"
+imageAlt: "Cuisine blanche avec four et micro-ondes encastrés et plan de travail en marbre"
+imageCredit: "Photo : Jason Briscoe, Unsplash (recadrée)"
 faq:
   - question: "Comment lire l'étiquette énergie d'un appareil électroménager ?"
     answer: "L'étiquette énergie européenne classe l'appareil de A (le plus efficace) à G (le moins efficace), indique sa consommation d'énergie de référence et des informations propres à la catégorie, comme la capacité ou le niveau sonore. Un QR code renvoie vers la fiche du produit dans la base de données européenne EPREL. Pour comparer deux appareils, il faut comparer des modèles de même catégorie et de capacité proche."

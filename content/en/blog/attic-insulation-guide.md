@@ -8,8 +8,8 @@ categories: ["Energy renovation"]
 tags: ["insulation", "attic", "energy renovation", "home improvement"]
 author: "claire-beaumont"
 image: "/images/blog/isolation-des-combles.jpg"
-imageAlt: "Mineral wool insulation laid between the rafters of an unused loft"
-imageCredit: "Photo by zieak via Flickr (CC BY 2.0)"
+imageAlt: "Attic converted into a living room with roof windows"
+imageCredit: "Photo: Emily Wang, Unsplash (cropped)"
 faq:
   - question: "How do you insulate an attic?"
     answer: "Attic insulation depends on its layout. Unused lofts are usually insulated by blowing loose-fill insulation or rolling out insulation over the floor. Converted attics are insulated under the roof, between and below the rafters, or from the outside when the roof is being redone (a technique known as sarking)."

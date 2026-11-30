@@ -8,8 +8,8 @@ categories: ["Literie"]
 tags: ["matelas", "literie", "sommeil", "guide d'achat"]
 author: "claire-beaumont"
 image: "/images/blog/comment-choisir-son-matelas.jpg"
-imageAlt: "Pieds dépassant d'une couette blanche sur un lit au réveil"
-imageCredit: "Photo par jafsegal via Flickr (CC BY 2.0)"
+imageAlt: "Chambre lumineuse avec un lit blanc, une tête de lit grise et deux tables de chevet"
+imageCredit: "Photo : Lisa Anna, Unsplash (recadrée)"
 faq:
   - question: "Comment choisir son matelas ?"
     answer: "Pour choisir son matelas, il faut croiser quatre critères : la technologie (mousse, latex, ressorts ensachés), la fermeté adaptée à sa position de sommeil et à sa morphologie, les dimensions du lit et du sommier, et les conditions de vente (période d'essai, garantie, retours). Aucun matelas n'est le meilleur pour tout le monde : le bon choix dépend du dormeur."

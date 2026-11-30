@@ -6,7 +6,7 @@ Limite : 4 articles par semaine maximum. Mis a jour par `/create-article`.
 
 Semaine du 30 novembre au 6 decembre 2026. Articles generiques (environ 300 a 450 mots de corps), sans chiffre de marque, sans citation, sans blockquote sourcee. Aucune marque citee. Aucun releve de prix effectue.
 
-Images hero ajoutees le 30 novembre 2026 via l'API Openverse (filtre licences commercial + modification), choisies visuellement parmi 6 candidates par article. Meme image pour FR et EN. 11 images Flickr redimensionnees en JPEG 1024 px (cwebp absent), 1 image Rawpixel en WebP d'origine. Credits : jafsegal (matelas), Rawpixel CC0 (oreiller), Wonderlane (etiquette energie), dejankrsmanovic (lave-linge), homethods (canape), reiner.kraft (petit salon), USACE Europe District (DPE), zieak (combles), Didriks (comparatif literie), jm3 CC BY-SA (comparatif electromenager), Alexandervn_85 (entretien matelas), Digital Sextant (humidite). Toutes CC BY 2.0 sauf mention.
+Images hero (30 novembre 2026) : photos Unsplash sous Licence Unsplash gratuite (verifiee sur la page de chaque photo, pas d Unsplash+), recadrees en 1600x900 JPEG qualite 82, partagees par la paire FR/EN. Credit FR "Photo : [photographe], Unsplash (recadree)", EN "Photo: [photographer], Unsplash (cropped)". Elles remplacent les images Openverse/Flickr du meme jour (rendu juge trop amateur par Manon). Ids : matelas etRc_Kp3U_4 (Lisa Anna), oreiller 999xEzwi7oA (Kin Shing Lai), etiquette energie GliaHAJ3_5A (Jason Briscoe), lave-linge Bpz3PG_v9ks (Annie Spratt), canape L7EwHkq1B2s (Kara Eads), petit salon raxI_EcyfGw (Yehleen gaffney), DPE TiVPTYCG_3E (vu anh), combles Wv65tpVIdDg (Emily Wang), comparer literie RnAo-ha4bpM (Lotus Design N Print), comparer electromenager qslhV6cdYGw (GoodLifeConstruction), entretien matelas kBJe159aoMI (Skylar McKissack), humidite 9EyiD1RRYRs (Ozgu Ozden). Ecartees : Ot2iTXgC6fY (logos SMEG), 23coWmkTNSg (logo PlanetCare), iPYwrj2CZxE (logo LG), photos Spacejoy et dhvQAHkt89Y (rendus 3D).
 
 | Date | FR | EN | Categorie | Auteur |
 |---|---|---|---|---|
@@ -18,8 +18,8 @@ Images hero ajoutees le 30 novembre 2026 via l'API Openverse (filtre licences co
 | 2026-11-30 | amenager-un-petit-salon | how-to-furnish-a-small-living-room | Mobilier et Décoration | claire-beaumont |
 | 2026-11-30 | comprendre-le-dpe | understanding-the-french-dpe | Rénovation énergétique | claire-beaumont |
 | 2026-11-30 | isolation-des-combles | attic-insulation-guide | Rénovation énergétique | claire-beaumont |
-| 2026-11-30 | comment-comparer-des-marques-de-literie | how-to-compare-mattress-brands | Comparatifs + Literie | claire-beaumont |
-| 2026-11-30 | criteres-comparer-marques-electromenager | how-to-compare-home-appliance-brands | Comparatifs + Électroménager | claire-beaumont |
+| 2026-11-30 | comment-comparer-des-marques-de-literie | how-to-compare-mattress-brands | Literie (sorti de Comparatifs le 30/11) | claire-beaumont |
+| 2026-11-30 | criteres-comparer-marques-electromenager | how-to-compare-home-appliance-brands | Électroménager (sorti de Comparatifs le 30/11) | claire-beaumont |
 | 2026-11-30 | entretenir-son-matelas | how-to-care-for-your-mattress | Conseils Maison + Literie | claire-beaumont |
 | 2026-11-30 | reduire-humidite-maison | how-to-reduce-humidity-at-home | Conseils Maison | claire-beaumont |
 

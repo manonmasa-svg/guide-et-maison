@@ -8,8 +8,8 @@ categories: ["Rénovation énergétique"]
 tags: ["DPE", "rénovation énergétique", "diagnostic", "logement"]
 author: "claire-beaumont"
 image: "/images/blog/comprendre-le-dpe.jpg"
-imageAlt: "Maisons résidentielles récentes aux façades claires et toits gris"
-imageCredit: "Photo par USACE Europe District via Flickr (CC BY 2.0)"
+imageAlt: "Maison individuelle en bois éclairée à la tombée de la nuit"
+imageCredit: "Photo : vu anh, Unsplash (recadrée)"
 faq:
   - question: "Qu'est-ce que le DPE et comment le comprendre ?"
     answer: "Le diagnostic de performance énergétique (DPE) évalue la consommation d'énergie d'un logement et ses émissions de gaz à effet de serre. Il classe le logement de A (très performant) à G (très peu performant) et l'accompagne de recommandations de travaux. Il est obligatoire en France lors de la vente ou de la mise en location d'un logement."

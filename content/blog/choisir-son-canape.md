@@ -8,8 +8,8 @@ categories: ["Mobilier et Décoration"]
 tags: ["canapé", "mobilier", "salon", "guide d'achat"]
 author: "claire-beaumont"
 image: "/images/blog/choisir-son-canape.jpg"
-imageAlt: "Salon moderne avec canapé gris, coussins jaunes et table basse en bois"
-imageCredit: "Photo par homethods via Flickr (CC BY 2.0)"
+imageAlt: "Salon lumineux avec un canapé en cuir camel et des plantes vertes"
+imageCredit: "Photo : Kara Eads, Unsplash (recadrée)"
 faq:
   - question: "Comment choisir son canapé ?"
     answer: "Pour choisir son canapé, on mesure d'abord la pièce et les passages (portes, escaliers, ascenseur), puis on choisit la forme (droit, d'angle, méridienne, convertible). On compare ensuite la profondeur et la fermeté de l'assise, la structure, le garnissage et le revêtement, en fonction de l'usage : enfants, animaux, couchage d'appoint."

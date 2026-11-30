@@ -8,8 +8,8 @@ categories: ["Bedding"]
 tags: ["mattress", "bedding", "sleep", "buying guide"]
 author: "claire-beaumont"
 image: "/images/blog/comment-choisir-son-matelas.jpg"
-imageAlt: "Feet peeking out from under a white duvet on a bed in the morning"
-imageCredit: "Photo by jafsegal via Flickr (CC BY 2.0)"
+imageAlt: "Bright bedroom with a white bed, a grey headboard and two bedside tables"
+imageCredit: "Photo: Lisa Anna, Unsplash (cropped)"
 faq:
   - question: "How do you choose a mattress?"
     answer: "To choose a mattress, combine four criteria: the technology (foam, latex, pocket springs), a firmness suited to your sleeping position and body type, the size of the bed frame and base, and the terms of sale (trial period, warranty, returns). No mattress is the best for everyone: the right choice depends on the sleeper."

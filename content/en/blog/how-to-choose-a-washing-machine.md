@@ -8,8 +8,8 @@ categories: ["Home appliances"]
 tags: ["washing machine", "home appliances", "laundry", "buying guide"]
 author: "claire-beaumont"
 image: "/images/blog/choisir-son-lave-linge.jpg"
-imageAlt: "Drum of a front-loading washing machine filled with laundry"
-imageCredit: "Photo by dejankrsmanovic via Flickr (CC BY 2.0)"
+imageAlt: "White front-loading washing machine in a laundry cupboard"
+imageCredit: "Photo: Annie Spratt, Unsplash (cropped)"
 faq:
   - question: "How do you choose a washing machine?"
     answer: "To choose a washing machine, first decide on the format that fits the space (front-loader or top-loader), then the capacity suited to the size of the household. Next, compare the energy class, spin speed, noise level and useful programmes. Warranty, after-sales service and spare parts availability complete the decision."

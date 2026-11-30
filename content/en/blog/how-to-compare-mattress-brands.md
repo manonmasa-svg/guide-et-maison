@@ -4,12 +4,12 @@ translationKey: "comparer-marques-literie"
 date: 2026-11-30
 lastmod: 2026-11-30
 description: "How to compare mattress brands: range, materials, trial period, warranty, delivery and returns. The method for a reliable comparison."
-categories: ["Comparisons", "Bedding"]
+categories: ["Bedding"]
 tags: ["comparison", "mattress brands", "mattress", "method"]
 author: "claire-beaumont"
 image: "/images/blog/comment-comparer-des-marques-de-literie.jpg"
-imageAlt: "Bed made with linen bedding and cushions in a bright bedroom"
-imageCredit: "Photo by Didriks via Flickr (CC BY 2.0)"
+imageAlt: "Bedroom with a patterned green wall, a white bed and a green throw"
+imageCredit: "Photo: Lotus Design N Print, Unsplash (cropped)"
 faq:
   - question: "How do you compare mattress brands?"
     answer: "To compare mattress brands, apply the same framework to each: breadth of range, materials and technologies, trial period, warranty length and exclusions, delivery and return terms, and place of manufacture when stated. Each piece of information is checked on the brand's official pages on a given date."

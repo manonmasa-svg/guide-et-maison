@@ -8,8 +8,8 @@ categories: ["Rénovation énergétique"]
 tags: ["isolation", "combles", "rénovation énergétique", "travaux"]
 author: "claire-beaumont"
 image: "/images/blog/isolation-des-combles.jpg"
-imageAlt: "Isolant en laine minérale posé entre les chevrons d'un comble perdu"
-imageCredit: "Photo par zieak via Flickr (CC BY 2.0)"
+imageAlt: "Combles aménagés en salon avec fenêtres de toit"
+imageCredit: "Photo : Emily Wang, Unsplash (recadrée)"
 faq:
   - question: "Comment isoler ses combles ?"
     answer: "L'isolation des combles dépend de leur configuration. Les combles perdus, non habitables, s'isolent le plus souvent par soufflage d'isolant en vrac ou par déroulage de rouleaux sur le plancher. Les combles aménagés s'isolent sous la toiture, entre et sous les chevrons, ou par l'extérieur lors d'une réfection de toiture (technique dite sarking)."

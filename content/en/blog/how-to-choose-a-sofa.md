@@ -8,8 +8,8 @@ categories: ["Furniture and Decor"]
 tags: ["sofa", "furniture", "living room", "buying guide"]
 author: "claire-beaumont"
 image: "/images/blog/choisir-son-canape.jpg"
-imageAlt: "Modern living room with a grey sofa, yellow cushions and a wooden coffee table"
-imageCredit: "Photo by homethods via Flickr (CC BY 2.0)"
+imageAlt: "Bright living room with a tan leather sofa and green plants"
+imageCredit: "Photo: Kara Eads, Unsplash (cropped)"
 faq:
   - question: "How do you choose a sofa?"
     answer: "To choose a sofa, first measure the room and access points (doors, stairs, lift), then pick the shape (straight, corner, chaise longue, sofa bed). Next, compare seat depth and firmness, frame, filling and upholstery, depending on use: children, pets, occasional sleeping."

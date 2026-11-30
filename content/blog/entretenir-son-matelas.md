@@ -8,8 +8,8 @@ categories: ["Conseils Maison", "Literie"]
 tags: ["entretien", "matelas", "literie", "hygiène"]
 author: "claire-beaumont"
 image: "/images/blog/entretenir-son-matelas.jpg"
-imageAlt: "Drap de lit blanc froissé vu de près"
-imageCredit: "Photo par Alexandervn_85 via Flickr (CC BY 2.0)"
+imageAlt: "Draps de lit en coton écru froissés"
+imageCredit: "Photo : Skylar McKissack, Unsplash (recadrée)"
 faq:
   - question: "Comment entretenir son matelas ?"
     answer: "Pour entretenir son matelas, on aère la chambre et le lit chaque jour, on utilise un protège-matelas lavable, on fait pivoter ou retourner le matelas selon les recommandations du fabricant et on traite rapidement les taches avec un nettoyage localisé, sans détremper le matelas. On vérifie aussi que le sommier reste en bon état."

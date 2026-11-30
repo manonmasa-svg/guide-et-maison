@@ -8,8 +8,8 @@ categories: ["Home tips", "Bedding"]
 tags: ["care", "mattress", "bedding", "hygiene"]
 author: "claire-beaumont"
 image: "/images/blog/entretenir-son-matelas.jpg"
-imageAlt: "Close-up of a crumpled white bed sheet"
-imageCredit: "Photo by Alexandervn_85 via Flickr (CC BY 2.0)"
+imageAlt: "Crumpled off-white cotton bed sheets"
+imageCredit: "Photo: Skylar McKissack, Unsplash (cropped)"
 faq:
   - question: "How do you care for your mattress?"
     answer: "To care for your mattress, air the bedroom and the bed every day, use a washable mattress protector, rotate or flip the mattress as recommended by the manufacturer and deal with stains quickly by spot cleaning, without soaking the mattress. Also check that the bed base stays in good condition."
