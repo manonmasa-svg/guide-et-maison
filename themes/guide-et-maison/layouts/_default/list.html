@@ -1,0 +1,38 @@
+{{ define "main" }}
+
+<section class="list-header">
+    <div class="container">
+        {{- if or (eq .Kind "term") (eq .Kind "taxonomy") }}
+        <span class="list-kicker">{{ T "categories" }}</span>
+        {{- end }}
+        <h1>{{ .Title }}</h1>
+        {{ with .Description }}<p class="list-description">{{ . }}</p>{{ end }}
+        {{- if ne .Kind "taxonomy" }}
+        <span class="list-count">{{ T "articleCount" (len .RegularPagesRecursive) }}</span>
+        {{- end }}
+    </div>
+</section>
+
+<section class="list-content">
+    <div class="container">
+        {{- with .Content }}<div class="prose list-intro">{{ . }}</div>{{ end }}
+        {{- if eq .Kind "taxonomy" }}
+        <div class="grid-categories">
+            {{- range .Pages }}
+            <a href="{{ .RelPermalink }}" class="category-card">
+                <span class="category-name">{{ .Title }}</span>
+                <span class="category-count">{{ T "articleCount" (len .Pages) }}</span>
+            </a>
+            {{- end }}
+        </div>
+        {{- else }}
+        <div class="articles-list">
+            {{- range .RegularPagesRecursive.ByDate.Reverse }}
+            {{ partial "article-card.html" (dict "page" . "class" "article-card article-card-horizontal") }}
+            {{- end }}
+        </div>
+        {{- end }}
+    </div>
+</section>
+
+{{ end }}

@@ -1,0 +1,204 @@
+baseURL = "https://manonmasa-svg.github.io/guide-et-maison/"
+title = "Guide et Maison"
+theme = "guide-et-maison"
+
+defaultContentLanguage = "fr"
+defaultContentLanguageInSubdir = false
+
+# Slugs sans accents (Électroménager -> electromenager)
+removePathAccents = true
+
+# Garder la casse des noms de rubriques ("Mobilier et Décoration", pas "Mobilier Et Décoration")
+capitalizeListTitles = false
+
+enableRobotsTXT = false
+
+# Contenu FR a la racine de content/, contenu EN dans content/en/
+[[module.mounts]]
+  source = "content"
+  target = "content"
+  files = ["! en/**"]
+  [module.mounts.sites.matrix]
+    languages = ["fr"]
+[[module.mounts]]
+  source = "content/en"
+  target = "content"
+  [module.mounts.sites.matrix]
+    languages = ["en"]
+[[module.mounts]]
+  source = "static"
+  target = "static"
+[[module.mounts]]
+  source = "assets"
+  target = "assets"
+[[module.mounts]]
+  source = "layouts"
+  target = "layouts"
+[[module.mounts]]
+  source = "data"
+  target = "data"
+[[module.mounts]]
+  source = "i18n"
+  target = "i18n"
+[[module.mounts]]
+  source = "archetypes"
+  target = "archetypes"
+
+[languages]
+  [languages.fr]
+    locale = "fr-FR"
+    label = "Français"
+    weight = 1
+    title = "Guide et Maison"
+    [languages.fr.params]
+      description = "Guides d'achat et comparatifs pour bien équiper sa maison : literie, électroménager, mobilier et rénovation énergétique."
+      heroBadge = "Guides d'achat et comparatifs"
+      heroTitle = "Bien choisir pour sa maison"
+      heroDescription = "Literie, électroménager, mobilier, rénovation énergétique : des guides clairs et des comparatifs méthodiques pour faire les bons choix."
+      ogLocale = "fr_FR"
+      ogLocaleAlternate = "en_US"
+
+  [languages.en]
+    locale = "en-US"
+    label = "English"
+    weight = 2
+    title = "Guide et Maison"
+    [languages.en.params]
+      description = "Buying guides and comparisons to equip your home: bedding, home appliances, furniture and energy renovation."
+      heroBadge = "Buying guides and comparisons"
+      heroTitle = "Choosing well for your home"
+      heroDescription = "Bedding, home appliances, furniture, energy renovation: clear guides and methodical comparisons to help you make the right choices."
+      ogLocale = "en_US"
+      ogLocaleAlternate = "fr_FR"
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+
+# Menu FR
+[[languages.fr.menus.main]]
+  name = "Accueil"
+  pageRef = "/"
+  weight = 1
+[[languages.fr.menus.main]]
+  name = "Literie"
+  pageRef = "/categories/literie"
+  weight = 2
+[[languages.fr.menus.main]]
+  name = "Électroménager"
+  pageRef = "/categories/electromenager"
+  weight = 3
+[[languages.fr.menus.main]]
+  name = "Mobilier et Décoration"
+  pageRef = "/categories/mobilier-et-decoration"
+  weight = 4
+[[languages.fr.menus.main]]
+  name = "Rénovation énergétique"
+  pageRef = "/categories/renovation-energetique"
+  weight = 5
+[[languages.fr.menus.main]]
+  name = "Comparatifs"
+  pageRef = "/categories/comparatifs"
+  weight = 6
+[[languages.fr.menus.main]]
+  name = "Conseils Maison"
+  pageRef = "/categories/conseils-maison"
+  weight = 7
+[[languages.fr.menus.main]]
+  name = "Le Blog"
+  pageRef = "/blog"
+  weight = 99
+
+# Menu EN
+[[languages.en.menus.main]]
+  name = "Home"
+  pageRef = "/"
+  weight = 1
+[[languages.en.menus.main]]
+  name = "Bedding"
+  pageRef = "/categories/bedding"
+  weight = 2
+[[languages.en.menus.main]]
+  name = "Home appliances"
+  pageRef = "/categories/home-appliances"
+  weight = 3
+[[languages.en.menus.main]]
+  name = "Furniture and Decor"
+  pageRef = "/categories/furniture-and-decor"
+  weight = 4
+[[languages.en.menus.main]]
+  name = "Energy renovation"
+  pageRef = "/categories/energy-renovation"
+  weight = 5
+[[languages.en.menus.main]]
+  name = "Comparisons"
+  pageRef = "/categories/comparisons"
+  weight = 6
+[[languages.en.menus.main]]
+  name = "Home tips"
+  pageRef = "/categories/home-tips"
+  weight = 7
+[[languages.en.menus.main]]
+  name = "The Blog"
+  pageRef = "/blog"
+  weight = 99
+
+# Menu pied de page (pages statiques)
+[[languages.fr.menus.footer]]
+  name = "À propos"
+  pageRef = "/a-propos"
+  weight = 1
+[[languages.fr.menus.footer]]
+  name = "Contact"
+  pageRef = "/contact"
+  weight = 2
+[[languages.fr.menus.footer]]
+  name = "Plan du site"
+  pageRef = "/plan-du-site"
+  weight = 3
+[[languages.en.menus.footer]]
+  name = "About"
+  pageRef = "/about"
+  weight = 1
+[[languages.en.menus.footer]]
+  name = "Contact"
+  pageRef = "/contact"
+  weight = 2
+[[languages.en.menus.footer]]
+  name = "Site map"
+  pageRef = "/site-map"
+  weight = 3
+
+[params]
+  default_og_image = "/images/og-default.png"
+  logo = "/favicon.svg"
+  founding_year = "2026"
+  expertise = ["Literie", "Électroménager", "Mobilier", "Décoration intérieure", "Rénovation énergétique", "Guides d'achat"]
+  defaultAuthor = "claire-beaumont"
+
+[sitemap]
+  changefreq = "weekly"
+  filename = "sitemap.xml"
+  priority = 0.5
+
+[outputs]
+  home = ["html", "rss"]
+  section = ["html", "rss"]
+
+[related]
+  includeNewer = true
+  threshold = 80
+  [[related.indices]]
+    name = "categories"
+    weight = 100
+  [[related.indices]]
+    name = "tags"
+    weight = 80
+
+[markup]
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 3
+    ordered = true
+  [markup.goldmark.renderer]
+    unsafe = true

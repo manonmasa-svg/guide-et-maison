@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 80" role="img" aria-label="Guide et Maison">
+  <path d="M10 40 L34 18 L58 40" fill="none" stroke="#A44A2F" stroke-width="3" stroke-linecap="square"/>
+  <text x="34" y="66" text-anchor="middle" font-family="'Playfair Display', Didot, Georgia, serif" font-size="30" fill="#1C1B19">G</text>
+  <text x="76" y="54" font-family="'Playfair Display', Didot, Georgia, serif" font-size="38" fill="#1C1B19">Guide <tspan font-style="italic" font-size="28" fill="#A44A2F">et</tspan> Maison</text>
+</svg>

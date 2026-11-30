@@ -1,0 +1,46 @@
+{{ define "main" }}
+{{- $articles := where site.RegularPages "Section" "blog" -}}
+
+<section class="hero">
+    <div class="container hero-content">
+        <span class="hero-badge">{{ site.Params.heroBadge }}</span>
+        <h1>{{ site.Params.heroTitle }}</h1>
+        <p class="hero-description">{{ site.Params.heroDescription }}</p>
+        {{ with site.GetPage "/blog" }}<a href="{{ .RelPermalink }}" class="btn-primary">{{ T "exploreBlog" }}</a>{{ end }}
+    </div>
+</section>
+
+{{- with first 1 $articles }}
+<section class="featured-section">
+    <div class="container">
+        {{ partial "article-card.html" (dict "page" (index . 0) "class" "article-card article-card-featured" "eager" true) }}
+    </div>
+</section>
+{{- end }}
+
+<section class="categories-section">
+    <div class="container">
+        <h2 class="section-title">{{ T "ourCategories" }}</h2>
+        <div class="grid-categories">
+            {{- range site.Taxonomies.categories.Alphabetical }}
+            <a href="{{ .Page.RelPermalink }}" class="category-card">
+                <span class="category-name">{{ .Page.Title }}</span>
+                <span class="category-count">{{ T "articleCount" .Count }}</span>
+            </a>
+            {{- end }}
+        </div>
+    </div>
+</section>
+
+<section class="latest-section">
+    <div class="container">
+        <h2 class="section-title">{{ T "latestArticles" }}</h2>
+        <div class="grid-articles">
+            {{- range first 6 (after 1 $articles) }}
+            {{ partial "article-card.html" (dict "page" . "class" "article-card") }}
+            {{- end }}
+        </div>
+    </div>
+</section>
+
+{{ end }}

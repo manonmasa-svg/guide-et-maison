@@ -1,0 +1,44 @@
+{{ define "main" }}
+
+<section class="sitemap-page">
+    <header class="list-header">
+        <div class="container">
+            <h1>{{ .Title }}</h1>
+            <p class="list-description">{{ T "sitemapIntro" }} {{ site.Title }}</p>
+        </div>
+    </header>
+
+    <div class="sitemap-content">
+        <div class="container container-narrow">
+
+            <div class="sitemap-section">
+                <h2>{{ T "mainPages" }}</h2>
+                <ul class="sitemap-list">
+                    {{- range site.Menus.main }}
+                    <li><a href="{{ .URL }}">{{ .Name }}</a></li>
+                    {{- end }}
+                    {{- range site.Menus.footer }}
+                    <li><a href="{{ .URL }}">{{ .Name }}</a></li>
+                    {{- end }}
+                </ul>
+            </div>
+
+            {{- range site.Taxonomies.categories.Alphabetical }}
+            <div class="sitemap-section">
+                <h2><a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a></h2>
+                <ul class="sitemap-list">
+                    {{- range .Pages.ByDate.Reverse }}
+                    <li>
+                        <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+                        <span class="sitemap-date">{{ .Lastmod.Format "02/01/2006" }}</span>
+                    </li>
+                    {{- end }}
+                </ul>
+            </div>
+            {{- end }}
+
+        </div>
+    </div>
+</section>
+
+{{ end }}

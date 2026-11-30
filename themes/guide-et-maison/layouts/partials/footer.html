@@ -1,0 +1,33 @@
+<footer class="site-footer">
+    <div class="footer-container">
+        <div class="footer-grid">
+            <div class="footer-col footer-brand">
+                <a href="{{ site.Home.RelPermalink }}" class="footer-logo">Guide <em>et</em> Maison</a>
+                <p>{{ site.Params.description }}</p>
+            </div>
+            <div class="footer-col">
+                <h2 class="footer-heading">{{ T "categories" }}</h2>
+                <ul>
+                    {{- range site.Taxonomies.categories.Alphabetical }}
+                    <li><a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a></li>
+                    {{- end }}
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h2 class="footer-heading">{{ T "information" }}</h2>
+                <nav aria-label="{{ T "footerNav" }}">
+                    <ul>
+                        {{- with site.GetPage "/blog" }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}
+                        {{- range site.Menus.footer }}
+                        <li><a href="{{ .URL }}">{{ .Name }}</a></li>
+                        {{- end }}
+                        <li><a href="{{ "index.xml" | relLangURL }}">RSS</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; {{ now.Year }} {{ site.Title }}. {{ T "allRights" }}</p>
+        </div>
+    </div>
+</footer>

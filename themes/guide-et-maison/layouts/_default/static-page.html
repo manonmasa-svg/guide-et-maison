@@ -1,0 +1,23 @@
+{{ define "main" }}
+
+<article class="static-page">
+    <header class="list-header">
+        <div class="container container-narrow">
+            <nav class="breadcrumb" aria-label="{{ T "breadcrumb" }}">
+                <ol class="breadcrumb-list">
+                    <li class="breadcrumb-item"><a href="{{ site.Home.RelPermalink }}">{{ T "home" }}</a></li>
+                    <li class="breadcrumb-item"><span aria-current="page">{{ .Title }}</span></li>
+                </ol>
+            </nav>
+            <h1>{{ .Title }}</h1>
+            {{ with .Description }}<p class="list-description">{{ . }}</p>{{ end }}
+        </div>
+    </header>
+    <div class="container container-narrow">
+        <div class="prose article-content static-content">
+            {{ .Content }}
+        </div>
+    </div>
+</article>
+
+{{ end }}

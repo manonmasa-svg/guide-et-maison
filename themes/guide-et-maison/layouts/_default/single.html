@@ -1,0 +1,167 @@
+{{ define "main" }}
+{{- $lang := site.Language.Lang -}}
+{{- $authorData := dict -}}
+{{- with .Params.author }}{{ with index hugo.Data.authors . }}{{ $authorData = . }}{{ end }}{{ end -}}
+{{- $cat := "" -}}
+{{- with .GetTerms "categories" }}{{ $cat = index . 0 }}{{ end -}}
+{{- $sep := "<svg class=\"breadcrumb-sep\" width=\"14\" height=\"14\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" aria-hidden=\"true\"><polyline points=\"6 4 10 8 6 12\" /></svg>" | safeHTML -}}
+
+<article class="single-article">
+    <div class="container">
+
+        <nav class="breadcrumb" aria-label="{{ T "breadcrumb" }}">
+            <ol class="breadcrumb-list">
+                <li class="breadcrumb-item"><a href="{{ site.Home.RelPermalink }}">{{ T "home" }}</a>{{ $sep }}</li>
+                {{- with site.GetPage "/blog" }}
+                <li class="breadcrumb-item"><a href="{{ .RelPermalink }}">{{ T "blog" }}</a>{{ $sep }}</li>
+                {{- end }}
+                {{- with $cat }}
+                <li class="breadcrumb-item"><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ $sep }}</li>
+                {{- end }}
+                <li class="breadcrumb-item"><span aria-current="page">{{ .Title }}</span></li>
+            </ol>
+        </nav>
+
+        <div class="article-hero{{ if not .Params.image }} article-hero-noimage{{ end }}">
+            <div class="article-hero-text">
+                <div class="article-meta">
+                    {{- with $cat }}
+                    <a href="{{ .RelPermalink }}" class="article-category">{{ .LinkTitle }}</a>
+                    <span class="meta-separator" aria-hidden="true">·</span>
+                    {{- end }}
+                    <time class="article-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ time.Format ":date_long" .Date }}</time>
+                    <span class="meta-separator" aria-hidden="true">·</span>
+                    <span class="article-reading-time">{{ .ReadingTime }} {{ T "readingTime" }}</span>
+                </div>
+
+                <h1 class="article-title">{{ replace (.Title | htmlEscape) " :" "&nbsp;:" | safeHTML }}</h1>
+                {{ with .Description }}<p class="article-description">{{ . }}</p>{{ end }}
+
+                <div class="article-author-bar">
+                    {{- with $authorData }}
+                    <div class="author-info">
+                        {{- if and .avatar (os.FileExists (path.Join "static" .avatar)) }}
+                        <img src="{{ strings.TrimPrefix "/" .avatar | relURL }}" alt="{{ .name }}" class="author-avatar" width="48" height="48" loading="lazy">
+                        {{- else }}
+                        <div class="author-avatar author-avatar-placeholder" aria-hidden="true">{{ substr .name 0 1 }}</div>
+                        {{- end }}
+                        <div class="author-text">
+                            <span class="author-name">{{ .name }}</span>
+                            {{ with index .role $lang }}<span class="author-role">{{ . }}</span>{{ end }}
+                        </div>
+                    </div>
+                    {{- end }}
+                    {{- if ne (.Lastmod.Format "2006-01-02") (.Date.Format "2006-01-02") }}
+                    <div class="article-updated">{{ T "updatedOn" }} {{ time.Format ":date_long" .Lastmod }}</div>
+                    {{- end }}
+                </div>
+            </div>
+
+            {{- with .Params.image }}
+            <figure class="article-hero-image">
+                <img src="{{ strings.TrimPrefix "/" . | relURL }}" alt="{{ with $.Params.imageAlt }}{{ . }}{{ else }}{{ $.Title }}{{ end }}" width="600" height="400" loading="eager" fetchpriority="high">
+                {{ with $.Params.imageCredit }}<figcaption class="article-hero-image-credit">{{ . }}</figcaption>{{ end }}
+            </figure>
+            {{- end }}
+        </div>
+
+        <div class="article-layout">
+            {{- with .TableOfContents }}{{ if gt (len .) 60 }}
+            <aside class="article-sidebar">
+                <nav class="toc" aria-label="{{ T "toc" }}">
+                    <div class="toc-title">{{ T "toc" }}</div>
+                    {{ . }}
+                </nav>
+            </aside>
+            {{- end }}{{ end }}
+
+            <div class="article-main">
+                <div class="prose article-content">
+                    {{ .Content }}
+                </div>
+
+                {{- with .GetTerms "tags" }}
+                <div class="article-tags-bottom">
+                    {{- range . }}
+                    <a href="{{ .RelPermalink }}" class="tag">#{{ .LinkTitle }}</a>
+                    {{- end }}
+                </div>
+                {{- end }}
+
+                {{- with $authorData }}
+                <aside class="author-box" aria-label="{{ T "aboutAuthor" }}">
+                    {{- if and .avatar (os.FileExists (path.Join "static" .avatar)) }}
+                    <img src="{{ strings.TrimPrefix "/" .avatar | relURL }}" alt="{{ .name }}" class="author-box-avatar" width="96" height="96" loading="lazy">
+                    {{- else }}
+                    <div class="author-box-avatar author-avatar-placeholder" aria-hidden="true">{{ substr .name 0 1 }}</div>
+                    {{- end }}
+                    <div class="author-box-content">
+                        <span class="author-box-label">{{ T "aboutAuthor" }}</span>
+                        <h2 class="author-box-name">{{ .name }}</h2>
+                        {{ with index .role $lang }}<span class="author-box-role">{{ . }}</span>{{ end }}
+                        {{ with index .bio $lang }}<p class="author-box-bio">{{ . }}</p>{{ end }}
+                        {{- with .expertise }}
+                        <div class="author-box-expertise">
+                            <span class="author-box-expertise-label">{{ T "expertise" }}</span>
+                            {{ delimit . ", " }}
+                        </div>
+                        {{- end }}
+                    </div>
+                </aside>
+                {{- end }}
+
+                {{- $related := site.RegularPages.Related . | first 3 }}
+                {{- with $related }}
+                <aside class="related-articles">
+                    <h2 class="related-title">{{ T "relatedArticles" }}</h2>
+                    <div class="related-grid">
+                        {{- range . }}
+                        <a href="{{ .RelPermalink }}" class="related-card">
+                            {{ with .GetTerms "categories" }}<span class="related-category">{{ (index . 0).LinkTitle }}</span>{{ end }}
+                            <h3>{{ .Title }}</h3>
+                            {{ with .Description }}<p>{{ . }}</p>{{ end }}
+                        </a>
+                        {{- end }}
+                    </div>
+                </aside>
+                {{- end }}
+
+                <nav class="article-footer" aria-label="{{ T "articlesNav" }}">
+                    <div class="article-nav">
+                        {{- with .PrevInSection }}
+                        <a href="{{ .RelPermalink }}" class="nav-prev">
+                            <span class="nav-label">{{ T "prevArticle" }}</span>
+                            <span class="nav-title">{{ .Title }}</span>
+                        </a>
+                        {{- end }}
+                        {{- with .NextInSection }}
+                        <a href="{{ .RelPermalink }}" class="nav-next">
+                            <span class="nav-label">{{ T "nextArticle" }}</span>
+                            <span class="nav-title">{{ .Title }}</span>
+                        </a>
+                        {{- end }}
+                    </div>
+                </nav>
+            </div>
+        </div>
+
+    </div>
+</article>
+
+<script>
+(function() {
+    if (!('IntersectionObserver' in window)) return;
+    var observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+            if (entry.isIntersecting) {
+                document.querySelectorAll('.toc a').forEach(function(a) { a.classList.remove('toc-active'); });
+                var link = document.querySelector('.toc a[href="#' + entry.target.id + '"]');
+                if (link) link.classList.add('toc-active');
+            }
+        });
+    }, { rootMargin: '-80px 0px -60% 0px', threshold: 0 });
+    document.querySelectorAll('.article-content h2, .article-content h3').forEach(function(h) { observer.observe(h); });
+})();
+</script>
+
+{{ end }}

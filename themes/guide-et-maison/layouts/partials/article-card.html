@@ -1,0 +1,23 @@
+{{- /* Carte article. Contexte : dict "page" (page) "class" (classe CSS) "eager" (bool) */ -}}
+{{- $p := .page -}}
+{{- $class := .class | default "article-card" -}}
+<article class="{{ $class }}">
+    <a href="{{ $p.RelPermalink }}" class="card-image-wrapper" tabindex="-1" aria-hidden="true">
+        {{- with $p.Params.image }}
+        <img src="{{ strings.TrimPrefix "/" . | relURL }}" alt="" class="card-image" {{ if $.eager }}loading="eager" fetchpriority="high"{{ else }}loading="lazy"{{ end }} width="600" height="400">
+        {{- else }}
+        <span class="card-image card-image-placeholder"><span>{{ substr $p.Title 0 1 }}</span></span>
+        {{- end }}
+    </a>
+    <div class="card-body">
+        <div class="article-meta">
+            {{- with $p.GetTerms "categories" }}
+            <a href="{{ (index . 0).RelPermalink }}" class="article-category">{{ (index . 0).LinkTitle }}</a>
+            {{- end }}
+            <time datetime="{{ $p.Date.Format "2006-01-02" }}">{{ time.Format ":date_long" $p.Date }}</time>
+        </div>
+        <h3 class="card-title"><a href="{{ $p.RelPermalink }}">{{ replace ($p.Title | htmlEscape) " :" "&nbsp;:" | safeHTML }}</a></h3>
+        {{- with $p.Description }}<p class="card-excerpt">{{ . }}</p>{{ end }}
+        <a href="{{ $p.RelPermalink }}" class="read-more" aria-label="{{ T "readMore" }} : {{ $p.Title }}">{{ T "readMore" }}</a>
+    </div>
+</article>
