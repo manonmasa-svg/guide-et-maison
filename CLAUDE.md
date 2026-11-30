@@ -80,7 +80,7 @@ Ce repo ne contient pas de site. Il contient les **instructions et templates** p
 - **Type dans le reseau** : B (mutualise), thematique maison et equipement B2C. Objectif vente de liens et mentions
 - **Description (FR)** : Guides d'achat et comparatifs pour bien équiper sa maison : literie, électroménager, mobilier et rénovation énergétique.
 - **Description (EN)** : Buying guides and comparisons to equip your home: bedding, home appliances, furniture and energy renovation.
-- **URL** : en ligne depuis le 30 novembre 2026 sur `https://manonmasa-svg.github.io/guide-et-maison/` (provisoire), repo `https://github.com/manonmasa-svg/guide-et-maison`, deploiement auto a chaque push sur `main` (domaine vise `guideetmaison.fr`, non achete au 30 novembre 2026). Au passage au domaine : changer `baseURL` dans `hugo.toml`, les URLs de `static/robots.txt` et `static/llms.txt`, ajouter `static/CNAME`
+- **URL** : en ligne depuis le 30 novembre 2026 sur `https://manonmasa-svg.github.io/guide-et-maison/` (provisoire), repo `https://github.com/manonmasa-svg/guide-et-maison`, deploiement auto a chaque push sur `main` (domaine retenu le 30 novembre 2026 : `guide-et-maison.fr`, achat non confirme ; `guideetmaison.fr` abandonne). Au passage au domaine : changer `baseURL` dans `hugo.toml`, les URLs de `static/robots.txt` et `static/llms.txt`, ajouter `static/CNAME`
 - **Style** : magazine deco, inspire d'Elle Deco, Marie Claire Maison et Cote Maison (fond blanc, noir profond, lin chaud, accent terracotta, filets fins, angles droits)
 - **Couleurs** : texte/primaire #1C1B19, fond #FFFFFF, fond alterne (lin) #F6F1EA, accent terracotta #A44A2F, texte secondaire #5E5852, bordures #E4DDD3
 - **Polices** : Playfair Display (titres), Source Serif 4 (texte), Jost (interface, menus, meta)
@@ -89,7 +89,7 @@ Ce repo ne contient pas de site. Il contient les **instructions et templates** p
 - **Categories (FR ↔ EN)** : Literie / Bedding ; Électroménager / Home appliances ; Mobilier et Décoration / Furniture and Decor ; Rénovation énergétique / Energy renovation ; Comparatifs / Comparisons ; Conseils Maison / Home tips
 - **Slugs categories (FR ↔ EN)** : literie / bedding ; electromenager / home-appliances ; mobilier-et-decoration / furniture-and-decor ; renovation-energetique / energy-renovation ; comparatifs / comparisons ; conseils-maison / home-tips
 - **Auteur principal du site** : `claire-beaumont`
-- **Pages statiques** : `a-propos` / `about`, `contact` / `contact` (layout `static-page`), `plan-du-site` / `site-map`. Adresse e-mail de contact : `contact@guide-et-maison.fr` (ajoutee le 30 novembre 2026, domaine `guide-et-maison.fr` avec tirets, different du domaine vise `guideetmaison.fr`)
+- **Pages statiques** : `a-propos` / `about`, `contact` / `contact` (layout `static-page`), `plan-du-site` / `site-map`. Adresse e-mail de contact : `contact@guide-et-maison.fr` (ajoutee le 30 novembre 2026, sur le domaine retenu `guide-et-maison.fr`)
 
 ### Specificites techniques de ce site
 
