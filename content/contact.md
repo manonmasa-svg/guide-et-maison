@@ -17,6 +17,6 @@ La rédaction de **Guide et Maison** lit tous les messages.
 
 ## Écrire à la rédaction
 
-Adresse e-mail : **[ADRESSE E-MAIL À DÉFINIR]**
+Adresse e-mail : [contact@guide-et-maison.fr](mailto:contact@guide-et-maison.fr)
 
 Pour un signalement d'erreur, merci d'indiquer l'URL de l'article concerné et la source de l'information corrigée.

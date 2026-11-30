@@ -89,7 +89,7 @@ Ce repo ne contient pas de site. Il contient les **instructions et templates** p
 - **Categories (FR ↔ EN)** : Literie / Bedding ; Électroménager / Home appliances ; Mobilier et Décoration / Furniture and Decor ; Rénovation énergétique / Energy renovation ; Comparatifs / Comparisons ; Conseils Maison / Home tips
 - **Slugs categories (FR ↔ EN)** : literie / bedding ; electromenager / home-appliances ; mobilier-et-decoration / furniture-and-decor ; renovation-energetique / energy-renovation ; comparatifs / comparisons ; conseils-maison / home-tips
 - **Auteur principal du site** : `claire-beaumont`
-- **Pages statiques** : `a-propos` / `about`, `contact` / `contact` (layout `static-page`), `plan-du-site` / `site-map`. Adresse e-mail de contact A DEFINIR (placeholder visible dans `content/contact.md` et `content/en/contact.md`)
+- **Pages statiques** : `a-propos` / `about`, `contact` / `contact` (layout `static-page`), `plan-du-site` / `site-map`. Adresse e-mail de contact : `contact@guide-et-maison.fr` (ajoutee le 30 novembre 2026, domaine `guide-et-maison.fr` avec tirets, different du domaine vise `guideetmaison.fr`)
 
 ### Specificites techniques de ce site
 

@@ -17,6 +17,6 @@ The **Guide et Maison** editorial team reads every message.
 
 ## Write to the editorial team
 
-Email address: **[EMAIL ADDRESS TO BE DEFINED]**
+Email address: [contact@guide-et-maison.fr](mailto:contact@guide-et-maison.fr)
 
 When reporting an error, please include the URL of the article concerned and the source of the corrected information.
