@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://manonmasa-svg.github.io/guide-et-maison/sitemap.xml
+Sitemap: https://guide-et-maison.fr/sitemap.xml

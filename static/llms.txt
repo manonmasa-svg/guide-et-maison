@@ -8,38 +8,38 @@ Guide et Maison est un magazine en ligne consacré à l'équipement et à l'amé
 
 ## Rubriques (FR)
 
-- [Literie](https://manonmasa-svg.github.io/guide-et-maison/categories/literie/) : matelas, oreillers, sommiers, linge de lit
-- [Électroménager](https://manonmasa-svg.github.io/guide-et-maison/categories/electromenager/) : lave-linge, réfrigérateurs, étiquette énergie
-- [Mobilier et Décoration](https://manonmasa-svg.github.io/guide-et-maison/categories/mobilier-et-decoration/) : canapés, rangements, aménagement
-- [Rénovation énergétique](https://manonmasa-svg.github.io/guide-et-maison/categories/renovation-energetique/) : DPE, isolation, ventilation
-- [Comparatifs](https://manonmasa-svg.github.io/guide-et-maison/categories/comparatifs/) : méthodes et comparatifs de marques
-- [Conseils Maison](https://manonmasa-svg.github.io/guide-et-maison/categories/conseils-maison/) : entretien et vie quotidienne
+- [Literie](https://guide-et-maison.fr/categories/literie/) : matelas, oreillers, sommiers, linge de lit
+- [Électroménager](https://guide-et-maison.fr/categories/electromenager/) : lave-linge, réfrigérateurs, étiquette énergie
+- [Mobilier et Décoration](https://guide-et-maison.fr/categories/mobilier-et-decoration/) : canapés, rangements, aménagement
+- [Rénovation énergétique](https://guide-et-maison.fr/categories/renovation-energetique/) : DPE, isolation, ventilation
+- [Comparatifs](https://guide-et-maison.fr/categories/comparatifs/) : comparatifs de marques
+- [Conseils Maison](https://guide-et-maison.fr/categories/conseils-maison/) : entretien et vie quotidienne
 
 ## Sections (EN)
 
-- [Bedding](https://manonmasa-svg.github.io/guide-et-maison/en/categories/bedding/)
-- [Home appliances](https://manonmasa-svg.github.io/guide-et-maison/en/categories/home-appliances/)
-- [Furniture and Decor](https://manonmasa-svg.github.io/guide-et-maison/en/categories/furniture-and-decor/)
-- [Energy renovation](https://manonmasa-svg.github.io/guide-et-maison/en/categories/energy-renovation/)
-- [Comparisons](https://manonmasa-svg.github.io/guide-et-maison/en/categories/comparisons/)
-- [Home tips](https://manonmasa-svg.github.io/guide-et-maison/en/categories/home-tips/)
+- [Bedding](https://guide-et-maison.fr/en/categories/bedding/)
+- [Home appliances](https://guide-et-maison.fr/en/categories/home-appliances/)
+- [Furniture and Decor](https://guide-et-maison.fr/en/categories/furniture-and-decor/)
+- [Energy renovation](https://guide-et-maison.fr/en/categories/energy-renovation/)
+- [Comparisons](https://guide-et-maison.fr/en/categories/comparisons/)
+- [Home tips](https://guide-et-maison.fr/en/categories/home-tips/)
 
 ## Articles recents
 
-- [Comment choisir son matelas : les critères essentiels](https://manonmasa-svg.github.io/guide-et-maison/blog/comment-choisir-son-matelas/)
-- [Comparer des marques de literie : la méthode en 6 critères](https://manonmasa-svg.github.io/guide-et-maison/blog/comment-comparer-des-marques-de-literie/)
-- [Comparer des marques d'électroménager : les critères clés](https://manonmasa-svg.github.io/guide-et-maison/blog/criteres-comparer-marques-electromenager/)
-- [Étiquette énergie de l'électroménager : comment la lire](https://manonmasa-svg.github.io/guide-et-maison/blog/comprendre-etiquette-energie-electromenager/)
-- [Comprendre le DPE : classes, étiquettes et enjeux](https://manonmasa-svg.github.io/guide-et-maison/blog/comprendre-le-dpe/)
-- [Isolation des combles : perdus ou aménagés, quelles solutions](https://manonmasa-svg.github.io/guide-et-maison/blog/isolation-des-combles/)
-- [Choisir son canapé : dimensions, assise et revêtement](https://manonmasa-svg.github.io/guide-et-maison/blog/choisir-son-canape/)
-- [How to choose a mattress: the essential criteria](https://manonmasa-svg.github.io/guide-et-maison/en/blog/how-to-choose-a-mattress/)
-- [How to compare mattress brands: a 6-criteria method](https://manonmasa-svg.github.io/guide-et-maison/en/blog/how-to-compare-mattress-brands/)
+- [Comment choisir son matelas : les critères essentiels](https://guide-et-maison.fr/blog/comment-choisir-son-matelas/)
+- [Comparer des marques de literie : la méthode en 6 critères](https://guide-et-maison.fr/blog/comment-comparer-des-marques-de-literie/)
+- [Comparer des marques d'électroménager : les critères clés](https://guide-et-maison.fr/blog/criteres-comparer-marques-electromenager/)
+- [Étiquette énergie de l'électroménager : comment la lire](https://guide-et-maison.fr/blog/comprendre-etiquette-energie-electromenager/)
+- [Comprendre le DPE : classes, étiquettes et enjeux](https://guide-et-maison.fr/blog/comprendre-le-dpe/)
+- [Isolation des combles : perdus ou aménagés, quelles solutions](https://guide-et-maison.fr/blog/isolation-des-combles/)
+- [Choisir son canapé : dimensions, assise et revêtement](https://guide-et-maison.fr/blog/choisir-son-canape/)
+- [How to choose a mattress: the essential criteria](https://guide-et-maison.fr/en/blog/how-to-choose-a-mattress/)
+- [How to compare mattress brands: a 6-criteria method](https://guide-et-maison.fr/en/blog/how-to-compare-mattress-brands/)
 
 ## Informations techniques
 
 - Generateur : Hugo
 - Hebergement : GitHub Pages
-- Sitemap : https://manonmasa-svg.github.io/guide-et-maison/sitemap.xml
-- RSS : https://manonmasa-svg.github.io/guide-et-maison/index.xml
-- Plan du site : https://manonmasa-svg.github.io/guide-et-maison/plan-du-site/
+- Sitemap : https://guide-et-maison.fr/sitemap.xml
+- RSS : https://guide-et-maison.fr/index.xml
+- Plan du site : https://guide-et-maison.fr/plan-du-site/
