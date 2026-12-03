@@ -156,6 +156,14 @@ enableRobotsTXT = false
   name = "Contact"
   pageRef = "/contact"
   weight = 3
+[[languages.fr.menus.footer]]
+  name = "Mentions légales"
+  pageRef = "/mentions-legales"
+  weight = 4
+[[languages.fr.menus.footer]]
+  name = "CGU"
+  pageRef = "/conditions-utilisation"
+  weight = 5
 [[languages.en.menus.footer]]
   name = "About"
   pageRef = "/about"
@@ -168,20 +176,20 @@ enableRobotsTXT = false
   name = "Contact"
   pageRef = "/contact"
   weight = 3
+[[languages.en.menus.footer]]
+  name = "Legal notice"
+  pageRef = "/legal-notice"
+  weight = 4
+[[languages.en.menus.footer]]
+  name = "Terms of use"
+  pageRef = "/terms-of-use"
+  weight = 5
 
 # Menu legal (ligne du bas du pied de page), meme structure que Parole de RH et Club Digital
-[[languages.fr.menus.legal]]
-  name = "Mentions légales"
-  pageRef = "/mentions-legales"
-  weight = 1
 [[languages.fr.menus.legal]]
   name = "Politique de confidentialité"
   pageRef = "/politique-de-confidentialite"
   weight = 2
-[[languages.fr.menus.legal]]
-  name = "Conditions d'utilisation"
-  pageRef = "/conditions-utilisation"
-  weight = 3
 [[languages.fr.menus.legal]]
   name = "Cookies"
   pageRef = "/cookies"
@@ -191,17 +199,9 @@ enableRobotsTXT = false
   pageRef = "/plan-du-site"
   weight = 5
 [[languages.en.menus.legal]]
-  name = "Legal notice"
-  pageRef = "/legal-notice"
-  weight = 1
-[[languages.en.menus.legal]]
   name = "Privacy policy"
   pageRef = "/privacy-policy"
   weight = 2
-[[languages.en.menus.legal]]
-  name = "Terms of use"
-  pageRef = "/terms-of-use"
-  weight = 3
 [[languages.en.menus.legal]]
   name = "Cookies"
   pageRef = "/cookies"
