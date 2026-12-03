@@ -1,0 +1,10 @@
+# Bloc "Nos guides essentiels" de l'accueil (FR + EN).
+# Selection editoriale choisie a la main : ce n'est PAS un classement d'audience
+# (le site n'a aucun outil de mesure). Ne jamais l'intituler "les plus lus".
+# Chaque ligne est le translationKey d'un article (identique en FR et en EN).
+# Ordre = ordre d'affichage. 5 articles maximum conseilles.
+- comprendre-dpe
+- choisir-matelas
+- etiquette-energie
+- choisir-canape
+- reduire-humidite

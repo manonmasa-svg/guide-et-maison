@@ -1,46 +1,98 @@
 {{ define "main" }}
 {{- $articles := where site.RegularPages "Section" "blog" -}}
 
-<section class="hero">
-    <div class="container hero-content">
+<section class="home-intro">
+    <div class="container">
         <span class="hero-badge">{{ site.Params.heroBadge }}</span>
         <h1>{{ site.Params.heroTitle }}</h1>
         <p class="hero-description">{{ site.Params.heroDescription }}</p>
-        {{ with site.GetPage "/blog" }}<a href="{{ .RelPermalink }}" class="btn-primary">{{ T "exploreBlog" }}</a>{{ end }}
     </div>
 </section>
 
-{{- with first 1 $articles }}
-<section class="featured-section">
+{{- /* A la une : photo pleine largeur, carte de titre qui chevauche le bas de l'image */ -}}
+{{- with first 1 $articles }}{{ with index . 0 }}
+{{- $cat := "" }}{{ with .GetTerms "categories" }}{{ $cat = index . 0 }}{{ end }}
+<section class="une" aria-labelledby="une-title">
+    <a href="{{ .RelPermalink }}" class="une-media" tabindex="-1" aria-hidden="true">
+        {{- with .Params.image }}
+        <img src="{{ strings.TrimPrefix "/" . | relURL }}" alt="" class="une-image" width="1600" height="900" loading="eager" fetchpriority="high">
+        {{- end }}
+    </a>
     <div class="container">
-        {{ partial "article-card.html" (dict "page" (index . 0) "class" "article-card article-card-featured" "eager" true) }}
+        <div class="une-card reveal">
+            <span class="une-flag">{{ T "featured" }}</span>
+            <div class="article-meta">
+                {{- with $cat }}<a href="{{ .RelPermalink }}" class="article-category">{{ .LinkTitle }}</a>{{ end }}
+                <time datetime="{{ .Date.Format "2006-01-02" }}">{{ time.Format ":date_long" .Date }}</time>
+            </div>
+            <h2 class="une-title" id="une-title"><a href="{{ .RelPermalink }}">{{ replace (.Title | htmlEscape) " :" "&nbsp;:" | safeHTML }}</a></h2>
+            {{ with .Description }}<p class="une-excerpt">{{ . }}</p>{{ end }}
+            <a href="{{ .RelPermalink }}" class="read-more" aria-label="{{ T "readMore" }} : {{ .Title }}">{{ T "readMore" }}</a>
+        </div>
     </div>
 </section>
+{{- end }}{{ end }}
+
+{{- /* Derniers articles + selection editoriale "Nos guides essentiels" */ -}}
+<section class="home-latest">
+    <div class="container home-latest-grid">
+        <div class="home-latest-main">
+            <h2 class="section-title-xl reveal">{{ T "latestArticles" }}</h2>
+            <div class="grid-articles grid-articles-2">
+                {{- range first 4 (after 1 $articles) }}
+                {{ partial "article-card.html" (dict "page" . "class" "article-card reveal" "badge" true) }}
+                {{- end }}
+            </div>
+        </div>
+        {{- with hugo.Data.essentials }}
+        <aside class="essentials reveal" aria-labelledby="essentials-title">
+            <h2 class="essentials-title" id="essentials-title">{{ T "essentials" }}</h2>
+            <ol class="essentials-list">
+                {{- range $i, $key := . }}
+                {{- with index (where site.RegularPages "Params.translationKey" $key) 0 }}
+                <li>
+                    <a href="{{ .RelPermalink }}" class="essentials-link">
+                        <span class="essentials-num" aria-hidden="true">{{ add $i 1 }}</span>
+                        <span class="essentials-text">
+                            {{- with .GetTerms "categories" }}<span class="essentials-cat">{{ (index . 0).LinkTitle }}</span>{{ end }}
+                            <span class="essentials-name">{{ .LinkTitle }}</span>
+                        </span>
+                    </a>
+                </li>
+                {{- end }}
+                {{- end }}
+            </ol>
+        </aside>
+        {{- end }}
+    </div>
+</section>
+
+{{- /* Une section par rubrique (ordre du menu), avec carrousel horizontal. Les rubriques vides sont masquees. */ -}}
+{{- range site.Menus.main }}
+{{- with .Page }}{{ if and (eq .Kind "term") .Pages }}
+{{- $rid := printf "rubric-%s" (path.Base (strings.TrimSuffix "/" .RelPermalink)) }}
+<section class="rubric-section" aria-labelledby="{{ $rid }}">
+    <div class="container">
+        <header class="rubric-head reveal">
+            <h2 class="section-title-xl" id="{{ $rid }}"><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
+            <a href="{{ .RelPermalink }}" class="see-all">{{ T "seeAll" }}<span class="visually-hidden"> : {{ .LinkTitle }}</span></a>
+        </header>
+        <div class="carousel" data-carousel>
+            <button type="button" class="carousel-btn carousel-prev" data-carousel-prev aria-label="{{ T "carouselPrev" }}" hidden>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <div class="carousel-track" data-carousel-track>
+                {{- range .Pages.ByDate.Reverse }}
+                {{ partial "article-card.html" (dict "page" . "class" "article-card carousel-item" "compact" true) }}
+                {{- end }}
+            </div>
+            <button type="button" class="carousel-btn carousel-next" data-carousel-next aria-label="{{ T "carouselNext" }}" hidden>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+        </div>
+    </div>
+</section>
+{{- end }}{{ end }}
 {{- end }}
-
-<section class="categories-section">
-    <div class="container">
-        <h2 class="section-title">{{ T "ourCategories" }}</h2>
-        <div class="grid-categories">
-            {{- range site.Taxonomies.categories.Alphabetical }}
-            <a href="{{ .Page.RelPermalink }}" class="category-card">
-                <span class="category-name">{{ .Page.Title }}</span>
-                <span class="category-count">{{ T "articleCount" .Count }}</span>
-            </a>
-            {{- end }}
-        </div>
-    </div>
-</section>
-
-<section class="latest-section">
-    <div class="container">
-        <h2 class="section-title">{{ T "latestArticles" }}</h2>
-        <div class="grid-articles">
-            {{- range first 6 (after 1 $articles) }}
-            {{ partial "article-card.html" (dict "page" . "class" "article-card") }}
-            {{- end }}
-        </div>
-    </div>
-</section>
 
 {{ end }}

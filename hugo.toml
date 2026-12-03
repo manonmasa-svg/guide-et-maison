@@ -86,15 +86,15 @@ enableRobotsTXT = false
   weight = 2
 [[languages.fr.menus.main]]
   name = "Électroménager"
-  pageRef = "/categories/electromenager"
+  pageRef = "/categories/électroménager"
   weight = 3
 [[languages.fr.menus.main]]
   name = "Mobilier et Décoration"
-  pageRef = "/categories/mobilier-et-decoration"
+  pageRef = "/categories/mobilier-et-décoration"
   weight = 4
 [[languages.fr.menus.main]]
   name = "Rénovation énergétique"
-  pageRef = "/categories/renovation-energetique"
+  pageRef = "/categories/rénovation-énergétique"
   weight = 5
 [[languages.fr.menus.main]]
   name = "Comparatifs"
