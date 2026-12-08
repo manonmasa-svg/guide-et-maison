@@ -2602,3 +2602,10 @@ h1, h2, h3 { text-wrap: balance; }
 /* Bouton retour en haut : terracotta pour rester visible sur le fond noir du footer */
 .back-to-top { background: var(--accent); }
 .back-to-top:hover { background: var(--primary); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.4); }
+
+/* Tableaux d articles : defilement horizontal sur petit ecran (comparatifs a 4 marques et plus) */
+@media (max-width: 768px) {
+    .article-content table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .article-content th, .article-content td { min-width: 9rem; }
+    .article-content th:first-child, .article-content td:first-child { min-width: 7.5rem; }
+}

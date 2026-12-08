@@ -3,6 +3,12 @@ name: Deploy Hugo site to Pages
 on:
   push:
     branches: ["main"]
+  schedule:
+    # Publie les articles programmes (date future dans le frontmatter). Hugo ne les construit
+    # qu une fois leur date passee : il faut donc reconstruire le site apres l heure prevue.
+    # GitHub retarde parfois les taches planifiees : on multiplie les creneaux, a 2 et 32 minutes
+    # de 7 h a 10 h UTC (8 h 02 a 11 h 32 a Paris en hiver, 9 h 02 a 12 h 32 en ete).
+    - cron: "2,32 7-10 * * *"
   workflow_dispatch:
     inputs:
       indexnow_all:
