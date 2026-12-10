@@ -4,7 +4,7 @@ description: "Legal notice of the Guide et Maison website: publisher, host, inte
 translationKey: "legal"
 layout: "static-page"
 date: 2026-11-30
-lastmod: 2026-11-30
+lastmod: 2026-12-10
 sitemap:
   priority: 0.2
 ---
@@ -23,7 +23,7 @@ The website is hosted by GitHub Pages, a service of GitHub, Inc., 88 Colin P Kel
 
 Texts published on Guide et Maison are the property of the publisher, unless stated otherwise. Reproducing them without permission is prohibited, except for short quotes accompanied by a link to the original page.
 
-Photographs come from Unsplash and are used under the [Unsplash License](https://unsplash.com/license). The photographer's name appears below the image in the relevant article.
+Photographs come from Unsplash and Pexels and are used under the [Unsplash License](https://unsplash.com/license) or the [Pexels License](https://www.pexels.com/license/). The photographer's name and the image library appear below the image in the relevant article.
 
 Brand and product names mentioned belong to their respective owners.
 

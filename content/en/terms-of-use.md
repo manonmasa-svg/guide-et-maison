@@ -4,7 +4,7 @@ description: "Terms of use of Guide et Maison: access to the website, nature of 
 translationKey: "terms"
 layout: "static-page"
 date: 2026-11-30
-lastmod: 2026-11-30
+lastmod: 2026-12-10
 sitemap:
   priority: 0.2
 ---
@@ -41,7 +41,7 @@ Guide et Maison may enter into partnerships with brands, retailers or other play
 
 Texts published on Guide et Maison are the property of the publisher, unless stated otherwise. Reproducing them without permission is prohibited, except for short quotes accompanied by a link to the original page.
 
-Photographs come from Unsplash and are used under the [Unsplash License](https://unsplash.com/license). The photographer's name appears below each image.
+Photographs come from Unsplash and Pexels and are used under the [Unsplash License](https://unsplash.com/license) or the [Pexels License](https://www.pexels.com/license/). The photographer's name and the image library appear below each image.
 
 ## Links to other websites
 

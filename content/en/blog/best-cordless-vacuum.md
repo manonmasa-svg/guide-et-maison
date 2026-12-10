@@ -2,14 +2,14 @@
 title: "What is the best cordless vacuum cleaner?"
 translationKey: "meilleur-aspirateur-sans-fil"
 date: 2026-12-10T08:00:00+01:00
-lastmod: 2026-12-10T08:00:00+01:00
+lastmod: 2026-12-10T21:00:00+01:00
 description: "Best cordless vacuum: Rowenta, Dreame, Samsung and Dyson compared on price, suction, battery life, warranty and returns."
 categories: ["Comparisons", "Home appliances"]
 tags: ["cordless vacuum", "stick vacuum", "vacuum comparison", "Rowenta", "Dyson", "Dreame", "Samsung"]
 author: "claire-beaumont"
 image: "/images/blog/meilleur-aspirateur-sans-fil.jpg"
-imageAlt: "Bright living room with a velvet sofa, a coffee table and a wooden floor"
-imageCredit: "Photo: Francesca Tosolini, Unsplash (cropped)"
+imageAlt: "Red and black stick vacuum used in front of a light wood armchair with an orange cushion"
+imageCredit: "Photo: Liliana Drew, Pexels (cropped)"
 faq:
   - question: "What is the best cordless vacuum cleaner?"
     answer: "On the criteria used in this comparison (price, suction, battery life, repairability, warranty and returns checked on 9 December 2026), the Rowenta X-Force Flex 13.60 comes out on top: 150 AW, up to 60 minutes of battery life, a removable battery, a repairability score of 9/10 and returns accepted for 90 days, for €299.99 on promotion. The Dreame V30 (€599) is the most powerful and longest-lasting on paper (330 AW, up to 90 minutes). The Samsung Jet 85S Complete (€499) has the largest dust bin (0.8 L). The Dyson V12 Detect Slim Absolute (€649) states 150 AW and up to 60 minutes, with 60 days to change your mind."

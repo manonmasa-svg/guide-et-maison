@@ -4,7 +4,7 @@ description: "Mentions légales du site Guide et Maison : éditeur, hébergeur, 
 translationKey: "legal"
 layout: "static-page"
 date: 2026-11-30
-lastmod: 2026-11-30
+lastmod: 2026-12-10
 sitemap:
   priority: 0.2
 ---
@@ -23,7 +23,7 @@ Le site est hébergé par GitHub Pages, un service de GitHub, Inc., 88 Colin P K
 
 Les textes publiés sur Guide et Maison sont la propriété de l'éditeur, sauf mention contraire. Leur reproduction sans autorisation est interdite, à l'exception des courtes citations accompagnées d'un lien vers la page d'origine.
 
-Les photographies proviennent d'Unsplash et sont utilisées selon la [licence Unsplash](https://unsplash.com/fr/licence). Le nom du photographe figure sous l'image de l'article concerné.
+Les photographies proviennent d'Unsplash et de Pexels et sont utilisées selon la [licence Unsplash](https://unsplash.com/fr/licence) ou la [licence Pexels](https://www.pexels.com/fr-fr/license/). Le nom du photographe et la banque d'images figurent sous l'image de l'article concerné.
 
 Les noms de marques et de produits cités appartiennent à leurs propriétaires respectifs.
 
