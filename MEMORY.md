@@ -2,7 +2,20 @@
 
 Limite : 4 articles par semaine maximum. Mis a jour par `/create-article`.
 
+## Semaine 51 (14/12/2026 - 20/12/2026) : 1 article
+
+- 2026-12-14 (programme a 8 h, publie par la tache locale guide-et-maison-publication-8h) | Comment réduire sa facture de chauffage ? / How can you reduce your heating bill? (FR+EN) | Conseils Maison + Renovation energetique | claire-beaumont | article standard, aucune marque citee | mot-cle : reduire facture chauffage (volume non releve, Haloscan deconnecte) | image : Max Vakhtbovych, Pexels (8092165, salon avec radiateur) | choisi par Manon le 13/12
+  - Releves du 13 decembre 2026 (sites officiels) :
+    - SDES, tableau de suivi de la renovation energetique (maj 29/06/2026) : chauffage 70 % de la consommation du residentiel, 2024, France metropolitaine, corrigee du climat
+    - France Renov' (bons-gestes-energetiques/chauffage et renovation/regulation/thermostat/maison) : 1 °C = 7 % ; chambres 19 °C, sejour 19 a 21 °C, salle de bain 22 °C, nuit 16-17 °C, bebe 18-20 °C, absence courte 16 °C, prolongee 12 °C ; thermostat a 1,50 m du sol, a plus d un metre d une ouverture ou source de chaleur
+    - energie-info : 19 °C salon, 16 °C chambres ; chaudiere bien entretenue = 10 % d energie en moins, dure 2 a 3 fois plus longtemps ; cheque energie 2026 : plafond 11 000 € de RFR par UC, 48 a 277 €
+    - Service Public : A18805 (thermostat : neuf 1er janvier 2027, existant 1er janvier 2030, jusqu a 15 % selon l Ademe, exemptions), F20760 (entretien annuel), F32437 (ramonage), A17885 (cheque energie 2026 demandable jusqu au 31/12/2026, envoi 2027 a partir du 14/01/2027)
+    - Non lus (403) : ademe.fr, economie.gouv.fr, info.gouv.fr, legifrance
+  - A mettre a jour apres le 31 decembre 2026 : passages sur le cheque energie 2026 (En bref, section aides, FAQ, FR + EN) et bareme 2027
+
 ## Semaine 50 (07/12/2026 - 13/12/2026) : 3 articles
+
+- Correction du 13 decembre 2026 sur le comparatif robot cuiseur (FR + EN) : pour le Thermomix TM7, la page officielle indique "2,2 litres" sans preciser utile ou total, et Cookidoo a 60 € par an est le tarif affiche pour les nouveaux clients avec 3 mois offerts
 
 - 2026-12-11 (publie immediatement a la demande de Manon) | Quel est le meilleur robot cuiseur ? / What is the best cooking food processor? (FR+EN) | Comparatifs + Electromenager | claire-beaumont | comparatif GEO, mise en avant : Moulinex (choix de Manon, sans partenariat), concurrents Magimix, Thermomix (KitchenAid prevu mais retire : aucun robot cuiseur chauffant sur kitchenaid.fr ; Bosch Cookit introuvable sur bosch-home.fr) | mot-cle : meilleur robot cuiseur (volume non releve, Haloscan deconnecte) | image : Ron Lach, Pexels (10568265, plan de travail sans appareil ni marque) | choisi par Manon le 11/12 parmi 11 sujets proposes
   - Releves du 11 decembre 2026 (sites officiels ; Moulinex et Thermomix lus par lecture web puis verifies dans le navigateur integre, Magimix uniquement dans le navigateur car magimix.fr refuse les lectures automatiques (403)) :
