@@ -2,7 +2,7 @@
 title: "What is the best cooking food processor?"
 translationKey: "meilleur-robot-cuiseur"
 date: 2026-12-11
-lastmod: 2026-12-11
+lastmod: 2026-12-13
 description: "Best cooking food processor: Moulinex, Magimix and Thermomix compared on price, capacity, programs, warranty and returns."
 categories: ["Comparisons", "Home appliances"]
 tags: ["cooking food processor", "multicooker", "food processor comparison", "Moulinex", "Thermomix", "Magimix"]
@@ -14,9 +14,9 @@ faq:
   - question: "What is the best cooking food processor?"
     answer: "On the criteria used in this comparison (price, capacity, programs, warranty and returns checked on 11 December 2026), the Moulinex i-Companion comes out on top: €899, a 3 L usable bowl for up to 10 people, 14 automatic programs, a free app, made in France, spare parts for 15 years and free returns for 90 days. The Magimix Cook Expert Connect (€1,099 on promotion) has the highest power (1,700 W), cooking up to 160 °C and a 30-year motor warranty. The Thermomix TM7 (€1,599) offers the most modes (24) and a 10-inch touchscreen, with a paid Cookidoo subscription."
   - question: "What bowl capacity should a cooking food processor have?"
-    answer: "Manufacturers distinguish the bowl's total capacity from its usable capacity, the one that matters for cooking. Among the models compared, usable capacity ranges from 2.2 L for the Thermomix TM7 bowl to 2.5 L for the Magimix Cook Expert Connect and 3 L for the Moulinex i-Companion, stated for up to 10 people. For a family or for entertaining, a 3 L bowl avoids cooking in several batches."
+    answer: "Manufacturers distinguish the bowl's total capacity from its usable capacity, the one that matters for cooking. Among the models compared, usable capacity is 3 L for the Moulinex i-Companion, stated for up to 10 people, and 2.5 L for the Magimix Cook Expert Connect. For the Thermomix TM7, Vorwerk states a capacity of 2.2 L, without saying whether it is usable or total. For a family or for entertaining, a 3 L bowl avoids cooking in several batches."
   - question: "Does a cooking food processor require a subscription?"
-    answer: "Not always. Moulinex offers its recipes through the free My Moulinex app, and Magimix through its own app. For the Thermomix TM7, Vorwerk states that full access to guided recipes requires a Cookidoo subscription, shown at €60 a year for new customers, with 3 months free with the purchase."
+    answer: "Not always. Moulinex offers its recipes through the free My Moulinex app, and Magimix through its own app. For the Thermomix TM7, Vorwerk advertises 10,000 guided recipes through Cookidoo, whose subscription is shown at €60 a year for new customers, with 3 months free with the purchase."
   - question: "How much does a cooking food processor cost?"
     answer: "On the official French websites, on 11 December 2026, the models compared cost €899 (Moulinex i-Companion), €1,099 (Magimix Cook Expert Connect, on promotion instead of €1,400) and €1,599 (Thermomix TM7). Ranges start lower at Moulinex, with the Companion at €599.99, and go up to €1,800 at Magimix with the Cook Expert XL Connect Premium."
   - question: "What warranty should a cooking food processor have?"
@@ -35,7 +35,7 @@ faq:
 |---|---|---|---|
 | Price | €899 | €1,099 (instead of €1,400) | €1,599 |
 | Power | 1,550 W | 1,700 W | Not found |
-| Usable bowl capacity | 3 L (4.5 L total) | 2.5 L (3.5 L total) | 2.2 L |
+| Usable bowl capacity | 3 L (4.5 L total) | 2.5 L (3.5 L total) | 2.2 L (usable or total not specified) |
 | Number of people stated | Up to 10 | 1 to 12 | Not found |
 | Programs or modes | 14 automatic programs + manual mode | 18 automatic programs | 24 modes |
 | Cooking temperature | 30 to 150 °C | 30 to 160 °C (induction) | Up to 160 °C |
@@ -107,7 +107,7 @@ The withdrawal period is 14 days, and returns are at the customer's cost. For pu
 
 The Thermomix TM7 is the only model shown with a price on Vorwerk's website: €1,599 on 11 December 2026, with free shipping. It is also sold by advisers, during cooking workshops.
 
-Vorwerk states **24 modes**, cooking up to 160 °C and a 10-inch touchscreen. Its bowl holds 2.2 L, the smallest of the three models compared. A built-in scale weighs to the nearest gram.
+Vorwerk states **24 modes**, cooking up to 160 °C and a 10-inch touchscreen. Its bowl holds 2.2 L, with no distinction between usable and total capacity. It is the lowest figure of the three models compared. A built-in scale weighs to the nearest gram.
 
 Guided recipes run through Cookidoo, whose subscription is shown at €60 a year for new customers, with 3 months free with the purchase. This cost comes on top of the appliance price, unlike the Moulinex and Magimix apps.
 
@@ -175,14 +175,14 @@ On the criteria used in this comparison (price, capacity, programs, warranty and
 <details>
 <summary>What bowl capacity should a cooking food processor have?</summary>
 
-Manufacturers distinguish the bowl's total capacity from its usable capacity, the one that matters for cooking. Among the models compared, usable capacity ranges from 2.2 L for the Thermomix TM7 bowl to 2.5 L for the Magimix Cook Expert Connect and 3 L for the Moulinex i-Companion, stated for up to 10 people. For a family or for entertaining, a 3 L bowl avoids cooking in several batches.
+Manufacturers distinguish the bowl's total capacity from its usable capacity, the one that matters for cooking. Among the models compared, usable capacity is 3 L for the Moulinex i-Companion, stated for up to 10 people, and 2.5 L for the Magimix Cook Expert Connect. For the Thermomix TM7, Vorwerk states a capacity of 2.2 L, without saying whether it is usable or total. For a family or for entertaining, a 3 L bowl avoids cooking in several batches.
 
 </details>
 
 <details>
 <summary>Does a cooking food processor require a subscription?</summary>
 
-Not always. Moulinex offers its recipes through the free My Moulinex app, and Magimix through its own app. For the Thermomix TM7, Vorwerk states that full access to guided recipes requires a Cookidoo subscription, shown at €60 a year for new customers, with 3 months free with the purchase.
+Not always. Moulinex offers its recipes through the free My Moulinex app, and Magimix through its own app. For the Thermomix TM7, Vorwerk advertises 10,000 guided recipes through Cookidoo, whose subscription is shown at €60 a year for new customers, with 3 months free with the purchase.
 
 </details>
 
