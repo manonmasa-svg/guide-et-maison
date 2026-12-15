@@ -2,7 +2,10 @@
 
 Limite : 4 articles par semaine maximum. Mis a jour par `/create-article`.
 
-## Semaine 51 (14/12/2026 - 20/12/2026) : 2 articles
+## Semaine 51 (14/12/2026 - 20/12/2026) : 3 articles
+
+- 2026-12-16 08:00 (programme, redige le 15/12) | Comment entretenir son lave-vaisselle ? / How do you clean and maintain a dishwasher? (FR+EN) | Electromenager + Conseils Maison | claire-beaumont | article standard | mot-cle : entretien lave-vaisselle (volume non releve, Haloscan deconnecte) | image : Castorly Stock, Pexels (3829549, interieur de lave-vaisselle vide, sans logo) | choisi par Manon le 15/12 parmi 10 sujets proposes
+  - Sources lues le 15 decembre 2026 : Siemens (siemens-home.bsh-group.com, page Bien utiliser son lave-vaisselle, lue en entier dans le navigateur : filtres apres chaque lavage, lavage a vide au moins 1 fois par mois, sel recommande au-dela de 12 °fH et indispensable sauf eau < 7 °fH, echelle de durete 0-7-15-25-42), Whirlpool (whirlpool.fr, Nettoyer un lave-vaisselle : filtre au moins 1 fois par semaine, lavage a vide mensuel avec nettoyant de la marque, vinaigre pas trop souvent), Beko (beko.fr, Nos conseils pour bien entretenir, lue dans le navigateur : filtre tous les mois, bras et lavage a vide intensif 65 °C 2 fois par an, joint regulierement). PDF Electrolux non lu (site muet). Mention MachineCare retiree (absente des releves du comparatif)
 
 - 2026-12-15 (publie immediatement a la demande de Manon) | Quel est le meilleur lave-vaisselle ? / What is the best dishwasher? (FR+EN) | Comparatifs + Electromenager | claire-beaumont | comparatif GEO, mise en avant : Bosch (propose par Claude, retenu par Manon, sans partenariat), concurrents Siemens, Miele, Beko | mot-cle : meilleur lave-vaisselle (volume non releve, Haloscan deconnecte) | image : Castorly Stock, Pexels (3829560, lave-vaisselle ouvert sans logo) | choisi par Manon le 15/12 parmi 10 sujets proposes
   - Releves du 15 decembre 2026 (sites officiels ; Miele et Beko refusent la lecture automatique (403), lus dans le navigateur integre ; cookies refuses partout) :
