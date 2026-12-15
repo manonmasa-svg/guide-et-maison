@@ -2,7 +2,14 @@
 
 Limite : 4 articles par semaine maximum. Mis a jour par `/create-article`.
 
-## Semaine 51 (14/12/2026 - 20/12/2026) : 1 article
+## Semaine 51 (14/12/2026 - 20/12/2026) : 2 articles
+
+- 2026-12-15 (publie immediatement a la demande de Manon) | Quel est le meilleur lave-vaisselle ? / What is the best dishwasher? (FR+EN) | Comparatifs + Electromenager | claire-beaumont | comparatif GEO, mise en avant : Bosch (propose par Claude, retenu par Manon, sans partenariat), concurrents Siemens, Miele, Beko | mot-cle : meilleur lave-vaisselle (volume non releve, Haloscan deconnecte) | image : Castorly Stock, Pexels (3829560, lave-vaisselle ouvert sans logo) | choisi par Manon le 15/12 parmi 10 sujets proposes
+  - Releves du 15 decembre 2026 (sites officiels ; Miele et Beko refusent la lecture automatique (403), lus dans le navigateur integre ; cookies refuses partout) :
+    - Bosch (bosch-home.fr, fiche SMS4ECI28F Serie 4 pose libre 60 cm) : 1 109,99 € prix de vente maximum recommande, vente par partenaires ; A ; 54 kWh/100 cycles ; 9,0 L ; 42 dB classe B ; 14 couverts ; Eco 4:30 ; 6 programmes ; VarioDrawer ; Home Connect ; AquaStop ; EfficientDry ; reparabilite 9,1 ; 50,2 kg ; pieces detachees jusqu a 15 ans (bandeau du site) ; garantie legale 2 ans. Gamme : SMS4ECW28F blanc 1 009,99 €, SMS4ETI16E 899,99 € (classe B, reparabilite 9,1), SMS4ECI26E 1 019,99 € (classe D, 13 couverts, 44 dB), Serie 2 de 739,99 € a 809,99 €, Serie 6 SMS6ZCW10E 1 059,99 €, SMS6ECI36E 1 199,99 €
+    - Siemens (siemens-home.bsh-group.com, fiche SN25YI07CE iQ500) : 1 299,99 € prix recommande, revendeurs ; A ; 54 kWh ; 9,0 L ; 40 dB B ; 14 couverts ; Eco 4:55 ; 8 programmes ; Zeolith ; varioDrawer ; Home Connect ; reparabilite 9,0 ; 48,7 kg. iQ300 SN23EI03KE 999,99 € (B, 13 couverts, 42 dB), iQ700 SN27YI02CE 1 369,99 €
+    - Miele (miele.fr, G 5812 SC Active Plus blanc) : 1 114,42 €, "livraison et installation gratuites" ; A ; 54 kWh ; 8,2 L ; 42 dB B ; 14 couverts ; Eco 258 min ; 5 programmes ; tiroir 3D MultiFlex ; AutoOpen ; garantie standard 2 ans, extension jusqu a 10 ans en option ; "Teste pour une duree de vie de 20 ans" ; 53,5 kg ; reparabilite et connectivite non relevees. Gamme de 1 114,42 € (G 5811/G 5812) a 2 114,42 € (G 7623 SC AutoDos Excellence), prix des G 5611 non releve
+    - Beko (beko.fr, BDFN26460G bPRO 500) : pas de prix (revendeurs) ; A ; 42 dB ; 14 couverts ; 6 programmes ; connectivite "NA" ; panier a couverts ; ouverture auto ; AquaStop ; fabrication Turquie ; eau, kWh et duree Eco non releves ; "garantie pieces 10 ans en enregistrant votre produit" (conditions non lues, page en 403)
 
 - 2026-12-14 (programme a 8 h, publie par la tache locale guide-et-maison-publication-8h) | Comment réduire sa facture de chauffage ? / How can you reduce your heating bill? (FR+EN) | Conseils Maison + Renovation energetique | claire-beaumont | article standard, aucune marque citee | mot-cle : reduire facture chauffage (volume non releve, Haloscan deconnecte) | image : Max Vakhtbovych, Pexels (8092165, salon avec radiateur) | choisi par Manon le 13/12
   - Releves du 13 decembre 2026 (sites officiels) :
