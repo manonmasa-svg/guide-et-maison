@@ -2,7 +2,7 @@
 title: "How much does a dishwasher cycle really cost?"
 translationKey: "cout-cycle-lave-vaisselle"
 date: 2026-12-18T18:00:00+01:00
-lastmod: 2026-12-18T18:00:00+01:00
+lastmod: 2026-12-18T21:00:00+01:00
 description: "Dishwasher cycle cost: calculation by energy class using EPREL medians (7,988 models), from class A to class G."
 categories: ["Home appliances", "Home tips"]
 tags: ["dishwasher cycle cost", "dishwasher", "electricity consumption", "energy label", "EPREL"]
@@ -112,7 +112,7 @@ The lesson is not that every old appliance should be replaced immediately. It is
 
 Before buying, compare the kWh per 100 cycles and the litres per cycle, not just the letter. The comparison of the [best dishwasher]({{< relref "blog/best-dishwasher" >}}) records these two values for several models on the market. Day to day, favour the Eco programme when the soiling allows it, avoid nearly empty cycles and keep the filter and spray arms clean. These are modest actions, but repeated hundreds of times, they make the difference between consumption you put up with and consumption you understand.
 
-*Source note: the medians quoted come from the extraction of the European EPREL database published by JeChange, covering 7,988 models with 13 to 14 place settings. Dataset: [DOI 10.5281/zenodo.24608613](https://doi.org/10.5281/zenodo.24608613).*
+*Source note: the medians quoted come from the extraction of the European EPREL database published by JeChange, covering 7,988 models with 13 to 14 place settings. Full study (in French): [La consommation réelle des lave-vaisselle par classe énergie](https://www.lavevaissellepratique.com/2026/11/etude-consommation-lave-vaisselle-eprel.html). Dataset: [DOI 10.5281/zenodo.24608613](https://doi.org/10.5281/zenodo.24608613).*
 
 ## Frequently asked questions
 
