@@ -2,7 +2,7 @@
 title: "Combien coûte vraiment un cycle de lave-vaisselle ?"
 translationKey: "cout-cycle-lave-vaisselle"
 date: 2026-12-18T18:00:00+01:00
-lastmod: 2026-12-18T21:00:00+01:00
+lastmod: 2026-12-18T22:00:00+01:00
 description: "Coût d'un cycle de lave-vaisselle : calcul par classe énergie à partir des médianes EPREL (7 988 modèles), de la classe A à la classe G."
 categories: ["Électroménager", "Conseils Maison"]
 tags: ["coût cycle lave-vaisselle", "lave-vaisselle", "consommation électrique", "étiquette énergie", "EPREL"]
@@ -112,7 +112,7 @@ La leçon n'est pas qu'il faudrait remplacer immédiatement tout appareil ancien
 
 Avant un achat, comparez donc les kWh pour 100 cycles et les litres par cycle, pas seulement la lettre. Le comparatif du [meilleur lave-vaisselle]({{< relref "blog/meilleur-lave-vaisselle" >}}) relève ces deux valeurs pour plusieurs modèles du marché. Au quotidien, privilégiez le programme éco lorsque la salissure le permet, évitez les cycles presque vides et entretenez filtre et bras d'aspersion. Ce sont des gestes modestes, mais répétés des centaines de fois, ils font la différence entre une consommation subie et une consommation comprise.
 
-*Note de source : les médianes citées proviennent de l'extraction de la base européenne EPREL publiée par JeChange, portant sur 7 988 modèles de 13 à 14 couverts. Étude complète : [La consommation réelle des lave-vaisselle par classe énergie](https://www.lavevaissellepratique.com/2026/11/etude-consommation-lave-vaisselle-eprel.html). Jeu de données : [DOI 10.5281/zenodo.24608613](https://doi.org/10.5281/zenodo.24608613).*
+*Note de source : les médianes citées proviennent de l'extraction publiée par JeChange de la base européenne EPREL, portant sur 7 988 modèles de 13 à 14 couverts ; étude complète : https://www.lavevaissellepratique.com/2026/11/etude-consommation-lave-vaisselle-eprel.html -- jeu de données, DOI 10.5281/zenodo.24608613.*
 
 ## Questions fréquentes
 
