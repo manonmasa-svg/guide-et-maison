@@ -105,8 +105,9 @@
         "jobTitle": "{{ . }}"{{ end }}{{ with index .bio $lang }},
         "description": "{{ . }}"{{ end }}{{ with .expertise }},
         "knowsAbout": [{{ range $i, $e := . }}{{ if $i }}, {{ end }}"{{ $e }}"{{ end }}]{{ end }}{{ with .linkedinUrl }},
-        "sameAs": ["{{ . }}"]{{ end }},
-        "worksFor": { "@id": "{{ $orgID }}" }
+        "sameAs": ["{{ . }}"]{{ end }}{{ if .guest }}{{ with .organization }},
+        "worksFor": { "@type": "Organization", "name": "{{ . }}" }{{ end }}{{ else }},
+        "worksFor": { "@id": "{{ $orgID }}" }{{ end }}
     },{{ end }}
     "publisher": { "@id": "{{ $orgID }}" },
     "mainEntityOfPage": { "@type": "WebPage", "@id": "{{ .Permalink }}" },
