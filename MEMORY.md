@@ -2,6 +2,15 @@
 
 Limite : 4 articles par semaine maximum. Mis a jour par `/create-article`.
 
+## Semaine 52 (21/12/2026 - 27/12/2026) : 1 article
+
+- 2026-12-21 08:00 (programme, redige le 20/12) | Quelle est la meilleure friteuse sans huile ? / What is the best air fryer? (FR+EN) | Comparatifs + Electromenager | claire-beaumont | comparatif GEO, mise en avant : Ninja (propose par Claude, retenu par Manon, sans partenariat), concurrents Philips, Cosori | mot-cle : meilleure friteuse sans huile (volume non releve, Haloscan deconnecte) | image : FOX, Pexels (35285814, poulet dans une friteuse a air, sans marque)
+  - Releves du 20 decembre 2026 (lus dans le navigateur integre, cookies non acceptes) :
+    - Ninja (sharkninja.fr, Foodi Flex 10,4 L AF500EU, bleu nuit AF500EUCYD) : 169,99 € (au lieu de 269,99 €), noir en rupture, bleu nuit disponible ; 10,4 L, 1 tiroir + separateur ; 8 pers. et plus ; 2 470 W ; 40 a 240 °C ; 7 modes ; ceramique ; 56,79 x 38,81 x 41,91 cm ; 11,3 kg ; garantie commerciale 2 ans ; retour volontaire 30 jours apres reception (CGV) ; livraison offerte des 40 € ; connectivite non relevee. Gamme : AF110EU MAX 4,7 L 69,99 € (rupture), AF200EU DualZone 7,6 L 99,99 €, CRISPi DualZone 299,99 €
+    - Philips (home-appliances.philips/fr, NA353/14 Serie 3000 double bac) : 219,99 € ; 9 L (6 + 3) ; 2 750 W ; 200 °C max ; 8 prereglages ; connectivite "Non", application de recettes HomeID ; 315 x 444 x 348 mm ; 7,85 kg ; 2 ans ; retours : fiche produit 60 jours, page de demande de retour 30 jours apres reception (contradiction signalee dans l article) ; livraison gratuite des 49 €. NA150/00 7,1 L 119,99 € (au lieu de 154,99 €), NA565/00 vapeur 9,5 L 293,99 € (rupture)
+    - Cosori (lu chez Boulanger, ref 1237455, pas de boutique officielle francaise accessible : certificat invalide sur cosori.fr) : TwinFry Pro Ceramic KAAPAFCSSEU0204A 189,99 € ; 10 L (2 x 5) ; 2 800 W ; 35 a 240 °C ; 6 programmes ; 4 resistances ; ceramique sans PFAS ; VeSync ; pas de maintien au chaud ; 51,8 x 31,3 x 33,8 cm ; 9,2 kg ; 2 ans ; pieces 5 ans. TurboBlaze Chef Edition 109,99 €, Turbo Tower Pro 279,99 €
+  - Cout par cuisson : calcul de la redaction (puissance x 20 min x 0,25 €/kWh, hypothese deja employee dans l article cout d un cycle de lave-vaisselle)
+
 ## Semaine 51 (14/12/2026 - 20/12/2026) : 4 articles (quota atteint)
 
 - 2026-12-18 (publie immediatement a la demande de Manon) | Combien coûte vraiment un cycle de lave-vaisselle ? / How much does a dishwasher cycle really cost? (FR+EN) | Electromenager + Conseils Maison | abdelkader-slimani (AUTEUR INVITE, fiche ajoutee dans data/authors.yaml avec guest: true ; seo-head.html met alors worksFor = son organisation, pas Guide et Maison) | article invite gratuit de Lave-Vaisselle Pratique, texte de l auteur conserve | note de source : lien vers l etude sur lavevaissellepratique.com (ajoute le 18/12 au soir a la demande de Manon, exception a sa regle "pas de lien" pour les articles gratuits) + lien DOI Zenodo | image : AS Photography, Pexels (213162, bandeau de commande sans marque)
