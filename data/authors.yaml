@@ -250,6 +250,9 @@ abdelkader-slimani:
   role:
     fr: "Éditeur de Lave-Vaisselle Pratique"
     en: "Publisher of Lave-Vaisselle Pratique"
+  bio:
+    fr: "Abdelkader Slimani publie Lave-Vaisselle Pratique, un site éditorial français consacré aux lave-vaisselle : dépannage, entretien et consommation."
+    en: "Abdelkader Slimani publishes Lave-Vaisselle Pratique, a French editorial website dedicated to dishwashers: troubleshooting, maintenance and consumption."
   expertise:
     - Lave-vaisselle
     - Consommation d'énergie
@@ -270,6 +273,9 @@ baptiste-lahaye:
   role:
     fr: "Mandataire immobilier et fondateur de PartenaireFoyer"
     en: "Real estate agent and founder of PartenaireFoyer"
+  bio:
+    fr: "Baptiste Lahaye est mandataire immobilier et fondateur de PartenaireFoyer."
+    en: "Baptiste Lahaye is a real estate agent and the founder of PartenaireFoyer."
   expertise:
     - Immobilier
     - Achat et vente
