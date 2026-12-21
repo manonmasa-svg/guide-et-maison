@@ -271,11 +271,8 @@ baptiste-lahaye:
     fr: "Mandataire immobilier et fondateur de PartenaireFoyer"
     en: "Real estate agent and founder of PartenaireFoyer"
   role:
-    fr: "Contribution invitée"
-    en: "Guest contributor"
-  bio:
-    fr: "Baptiste Lahaye est mandataire immobilier et fondateur de PartenaireFoyer. Cet article est une contribution invitée, publiée sans contrepartie."
-    en: "Baptiste Lahaye is a real estate agent and the founder of PartenaireFoyer. This article is a guest contribution, published with no compensation."
+    fr: "Mandataire immobilier et fondateur de PartenaireFoyer"
+    en: "Real estate agent and founder of PartenaireFoyer"
   expertise:
     - Immobilier
     - Achat et vente
