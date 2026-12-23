@@ -2,7 +2,10 @@
 
 Limite : 4 articles par semaine maximum. Mis a jour par `/create-article`.
 
-## Semaine 52 (21/12/2026 - 27/12/2026) : 3 articles
+## Semaine 52 (21/12/2026 - 27/12/2026) : 4 articles (quota atteint)
+
+- 2026-12-24 08:00 (programme, redige le 23/12 ; date choisie par Claude, Manon n ayant donne que le sujet) | Comment nettoyer un canapé en tissu ? / How do you clean a fabric sofa? (FR+EN) | Conseils Maison + Mobilier et Decoration | claire-beaumont | article standard, sans marque mise en avant | mot-cle : nettoyer canapé tissu (volume non releve, Haloscan deconnecte) | image : Jesus Arias, Pexels (4401538, suceur d aspirateur sur assise verte, sans marque)
+  - Sources lues le 23 decembre 2026 : Vorwerk France (codes W/S/WS/X, aspirateur chaque semaine, nettoyage en profondeur 1 a 2 fois par an, housses 30 °C max, taches, dosages, page datee du 16/09/2026), Karcher Suisse (90 % des taches hydrosolubles, bicarbonate, sang a l eau froide, injecteur-extracteur), Sailrite (detail des codes), Sante Canada (javellisant et vinaigre ou ammoniaque : gaz toxiques). Pages de l Anses, Bissell et Darty illisibles (protection anti-bot), non citees
 
 - 2026-12-23 08:00 (programme, redige le 22/12) | Quel est le meilleur canapé-lit pour un couchage quotidien ? / What is the best sofa bed for everyday use? (FR+EN) | Comparatifs + Mobilier et Decoration | claire-beaumont | comparatif GEO, mise en avant : Vente-unique (choisie par Manon le 22/12, sans partenariat ; La Redoute prevue au depart mais site illisible, protection anti-bot, comme Maisons du Monde), concurrents Bobochic, IKEA | mot-cle : meilleur canapé lit couchage quotidien (volume non releve : Haloscan deconnecte, Semrush demande une connexion) | image : Mateusz Pielech, Pexels (41387382, canape-lit deplie, sans marque)
   - Releves du 22 decembre 2026 :
