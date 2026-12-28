@@ -8,8 +8,8 @@ categories: ["Comparisons", "Home appliances"]
 tags: ["bean-to-cup coffee machine", "automatic espresso machine", "coffee machine comparison", "De'Longhi", "Philips", "Krups", "Jura"]
 author: "claire-beaumont"
 image: "/images/blog/meilleure-machine-a-cafe-a-grain.jpg"
-imageAlt: "Espresso cup seen from above with golden crema, surrounded by coffee beans on a black background"
-imageCredit: "Photo: Ralf Ruppert, Pexels (cropped)"
+imageAlt: "Bean-to-cup coffee machine pouring a creamy espresso into a glass cup on the drip tray"
+imageCredit: "Photo: Nathan Mullet, Unsplash (cropped)"
 faq:
   - question: "What is the best bean-to-cup coffee machine?"
     answer: "On the criteria used in this comparison, checked on 28 December 2026, the De'Longhi Magnifica Start (€399) offers the most complete balance under €500: automatic milk carafe, hot water, and beans or ground coffee. The Krups Intensity Lait (€379.99) is the cheapest and makes 5 drinks, without hot water or ground coffee. The Philips 3300 Series (€469.99) makes 6 drinks, including an iced coffee, with a grinder claimed to be quieter. The Jura C9 (€899) is the most complete, with 17 specialities."

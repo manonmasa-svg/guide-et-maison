@@ -8,8 +8,8 @@ categories: ["Comparatifs", "Électroménager"]
 tags: ["machine à café à grain", "expresso broyeur", "comparatif machine à café", "De'Longhi", "Philips", "Krups", "Jura"]
 author: "claire-beaumont"
 image: "/images/blog/meilleure-machine-a-cafe-a-grain.jpg"
-imageAlt: "Tasse d'espresso vue de dessus avec sa crème dorée, entourée de grains de café sur un fond noir"
-imageCredit: "Photo : Ralf Ruppert, Pexels (recadrée)"
+imageAlt: "Machine à café à grain versant un espresso crémeux dans une tasse en verre posée sur la grille"
+imageCredit: "Photo : Nathan Mullet, Unsplash (recadrée)"
 faq:
   - question: "Quelle est la meilleure machine à café à grain ?"
     answer: "Sur les critères de ce comparatif relevés le 28 décembre 2026, la De'Longhi Magnifica Start (399 €) offre l'équilibre le plus complet sous 500 € : carafe à lait automatique, eau chaude, et café en grains ou moulu. La Krups Intensity Lait (379,99 €) est la moins chère et propose 5 boissons, sans eau chaude ni café moulu. La Philips Série 3300 (469,99 €) prépare 6 boissons, dont un café glacé, avec un broyeur annoncé plus silencieux. La Jura C9 (899 €) est la plus complète, avec 17 spécialités."
