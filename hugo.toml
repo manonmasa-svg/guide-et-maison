@@ -244,3 +244,7 @@ enableRobotsTXT = false
     ordered = true
   [markup.goldmark.renderer]
     unsafe = true
+
+# Garde les commentaires HTML (verification de propriete par une plateforme de netlinking)
+[minify.tdewolff.html]
+  keepComments = true
