@@ -1,8 +1,8 @@
 ---
 title: "What is the best bean-to-cup coffee machine?"
 translationKey: "meilleure-machine-a-cafe-a-grain"
-date: 2026-12-29T08:00:00+01:00
-lastmod: 2026-12-29T08:00:00+01:00
+date: 2026-12-28T14:15:00+01:00
+lastmod: 2026-12-28T14:15:00+01:00
 description: "Best bean-to-cup coffee machine: De'Longhi, Philips, Krups and Jura compared on price, drinks, milk system and cleaning."
 categories: ["Comparisons", "Home appliances"]
 tags: ["bean-to-cup coffee machine", "automatic espresso machine", "coffee machine comparison", "De'Longhi", "Philips", "Krups", "Jura"]

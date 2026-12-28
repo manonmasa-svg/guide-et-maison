@@ -1,8 +1,8 @@
 ---
 title: "Quelle est la meilleure machine à café à grain ?"
 translationKey: "meilleure-machine-a-cafe-a-grain"
-date: 2026-12-29T08:00:00+01:00
-lastmod: 2026-12-29T08:00:00+01:00
+date: 2026-12-28T14:15:00+01:00
+lastmod: 2026-12-28T14:15:00+01:00
 description: "Meilleure machine à café à grain : De'Longhi, Philips, Krups et Jura comparées sur le prix, les boissons, le lait et l'entretien."
 categories: ["Comparatifs", "Électroménager"]
 tags: ["machine à café à grain", "expresso broyeur", "comparatif machine à café", "De'Longhi", "Philips", "Krups", "Jura"]
