@@ -2,7 +2,7 @@
 title: "What is the best bean-to-cup coffee machine?"
 translationKey: "meilleure-machine-a-cafe-a-grain"
 date: 2026-12-28T14:15:00+01:00
-lastmod: 2026-12-28T14:15:00+01:00
+lastmod: 2026-12-29T19:06:00+01:00
 description: "Best bean-to-cup coffee machine: De'Longhi, Philips, Krups and Jura compared on price, drinks, milk system and cleaning."
 categories: ["Comparisons", "Home appliances"]
 tags: ["bean-to-cup coffee machine", "automatic espresso machine", "coffee machine comparison", "De'Longhi", "Philips", "Krups", "Jura"]
@@ -173,6 +173,8 @@ The **Jura C9** is for those who want to vary recipes and adjust every cup. For 
 The available space should be measured first. That includes the depth, access to the water tank and the room above the machine to fill the bean hopper.
 
 Water has a direct effect on maintenance. Hard water means more frequent descaling, just as it does when [cleaning a dishwasher]({{< relref "blog/how-to-clean-a-dishwasher" >}}). Setting the water hardness at first use avoids alerts that come too late.
+
+The steps, the time needed and the product to use are covered in the guide on how to [descale a bean-to-cup coffee machine]({{< relref "blog/descale-bean-to-cup-coffee-machine" >}}), based on the instructions of all four brands.
 
 The milk circuit needs the most care. Rinsing after each use and washing the parts regularly limits residue. If the carafe is to go in the machine, it is worth checking that it fits in the basket of the [dishwasher]({{< relref "blog/best-dishwasher" >}}).
 

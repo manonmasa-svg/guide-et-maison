@@ -2,7 +2,7 @@
 title: "Quelle est la meilleure machine à café à grain ?"
 translationKey: "meilleure-machine-a-cafe-a-grain"
 date: 2026-12-28T14:15:00+01:00
-lastmod: 2026-12-28T14:15:00+01:00
+lastmod: 2026-12-29T19:06:00+01:00
 description: "Meilleure machine à café à grain : De'Longhi, Philips, Krups et Jura comparées sur le prix, les boissons, le lait et l'entretien."
 categories: ["Comparatifs", "Électroménager"]
 tags: ["machine à café à grain", "expresso broyeur", "comparatif machine à café", "De'Longhi", "Philips", "Krups", "Jura"]
@@ -173,6 +173,8 @@ La **Jura C9** s'adresse à ceux qui veulent varier les recettes et ajuster chaq
 La place disponible se mesure en premier. Il faut compter la profondeur, l'accès au réservoir et l'espace au-dessus de l'appareil pour remplir le bac à grains.
 
 L'eau joue un rôle direct sur l'entretien. Une eau calcaire impose des détartrages plus fréquents, comme pour l'[entretien d'un lave-vaisselle]({{< relref "blog/entretien-lave-vaisselle" >}}). Régler la dureté de l'eau au premier démarrage évite des alertes trop tardives.
+
+Les étapes, la durée et le produit à utiliser sont détaillés dans le guide pour [détartrer une machine à café à grain]({{< relref "blog/detartrer-machine-a-cafe-a-grain" >}}), d'après les consignes des quatre marques.
 
 Le circuit de lait demande le plus de rigueur. Un rinçage après chaque usage et un lavage régulier des pièces limitent les résidus. Si la carafe doit passer en machine, mieux vaut vérifier qu'elle tient dans le panier du [lave-vaisselle]({{< relref "blog/meilleur-lave-vaisselle" >}}).
 
