@@ -1,8 +1,8 @@
 ---
 title: "How do you descale a bean-to-cup coffee machine?"
 translationKey: "detartrer-machine-a-cafe-a-grain"
-date: 2026-12-30T08:00:00+01:00
-lastmod: 2026-12-30T08:00:00+01:00
+date: 2026-12-29T18:51:00+01:00
+lastmod: 2026-12-29T18:51:00+01:00
 description: "Descale a bean-to-cup coffee machine: steps, time, descaler and filter, based on De'Longhi, Philips, Krups and Jura instructions."
 categories: ["Home tips", "Home appliances"]
 tags: ["descale coffee machine", "bean-to-cup coffee machine", "descaling", "limescale", "espresso machine"]

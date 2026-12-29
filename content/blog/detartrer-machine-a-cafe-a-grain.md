@@ -1,8 +1,8 @@
 ---
 title: "Comment détartrer une machine à café à grain ?"
 translationKey: "detartrer-machine-a-cafe-a-grain"
-date: 2026-12-30T08:00:00+01:00
-lastmod: 2026-12-30T08:00:00+01:00
+date: 2026-12-29T18:51:00+01:00
+lastmod: 2026-12-29T18:51:00+01:00
 description: "Détartrer une machine à café à grain : étapes, durée, produit et filtre, d'après les consignes de De'Longhi, Philips, Krups et Jura."
 categories: ["Conseils Maison", "Électroménager"]
 tags: ["détartrer machine à café à grain", "machine à café à grain", "détartrage", "calcaire", "expresso broyeur"]
