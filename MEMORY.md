@@ -2,8 +2,10 @@
 
 Limite : 4 articles par semaine maximum. Mis a jour par `/create-article`.
 
-## Semaine 53 (28/12/2026 - 03/01/2027) : 3 articles
+## Semaine 53 (28/12/2026 - 03/01/2027) : 4 articles (quota atteint)
 
+- 2026-12-31 08:00 (programme, redige le 30/12) | Comment nettoyer son lave-linge ? / How do you clean a washing machine? (FR+EN) | Conseils Maison + Electromenager | claire-beaumont | article standard, sans marque mise en avant | mot-cle : nettoyer lave-linge (volume non releve, Haloscan deconnecte) | image : Vlad Deep, Unsplash (ykivphUagM4, tambour inox vide, sans marque)
+  - Sources lues le 30 decembre 2026 : ADEME (infographie decembre 2020 : frequences, 1 appareil sur 2, 60 % gros electromenager), Que Choisir (page du 24/06/2019 : 60 °C une fois par mois, filtre, joint, vinaigre 1 L), Bosch (vinaigre et acide citrique deconseilles), Samsung (Eco Drum Clean 60 a 70 °C, filtre 5 a 6 fois par an, Javel non diluee)
 - 2026-12-30 (publie immediatement a la demande de Manon) | Quel est le meilleur surmatelas ? / What is the best mattress topper? (FR+EN) | Comparatifs + Literie | claire-beaumont | comparatif GEO, mise en avant : Emma (proposee par Claude, sujet valide par Manon, sans partenariat), concurrents : Tediber, Slome, Bultex | mot-cle : meilleur surmatelas (volume non releve, Haloscan deconnecte) | image : Byakuya Lifestyle, Pexels (9311926, surmatelas matelasse, sans marque)
   - Releves du 30 decembre 2026 en 140x190 : Emma Original Pro 233,50 € (467 €, promo jusqu au 05/01/2027), Emma Original 285 €, Performance 699 € (emma.fr, 30 nuits, 2 ans) ; Tediber universel 250 € (100 nuits, 2 ans) ; Slome Bambou souple 219,99 € (ferme en rupture), Premium 329,99 € (30 nuits, 10 ans) ; Bultex Memopower 253,40 € (-30 % jusqu au 05/01), Memomax 7 470 € (retour 14 jours, 2 ans)
   - A revoir apres le 05/01/2027 : fin des promotions Emma et Bultex, le classement d Emma depend du prix promotionnel
