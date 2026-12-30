@@ -2,7 +2,7 @@
 title: "Quel est le meilleur matelas pour le dos ?"
 translationKey: "meilleur-matelas-dos"
 date: 2026-12-09T08:00:00+01:00
-lastmod: 2026-12-09T08:00:00+01:00
+lastmod: 2026-12-30T18:20:08+01:00
 description: "Meilleur matelas pour le dos : Tediber, Emma, Slome et Bultex comparés sur le soutien, la fermeté, le prix, l'essai et la garantie."
 categories: ["Comparatifs", "Literie"]
 tags: ["matelas pour le dos", "comparatif matelas", "Tediber", "Emma", "Slome", "Bultex"]
@@ -148,6 +148,8 @@ Les ressorts ensachés limitent la transmission des mouvements d'un dormeur à l
 ## Comment choisir un matelas pour le dos sans se tromper
 
 Les critères généraux pour [choisir son matelas]({{< relref "blog/comment-choisir-son-matelas" >}}) s'appliquent : technologie, fermeté, dimensions et conditions de vente. Pour un dos sensible, quelques points méritent une attention particulière.
+
+Changer de matelas n'est pas toujours nécessaire. Si le matelas actuel est encore en bon état mais trop ferme, le comparatif du [meilleur surmatelas]({{< relref "blog/meilleur-surmatelas" >}}) présente une solution moins coûteuse. Sur un matelas affaissé, en revanche, un surmatelas ne recrée pas le soutien perdu.
 
 Le sommier fait partie du système de couchage. Un sommier affaissé réduit le soutien du meilleur matelas, et certaines garanties excluent des types de sommier, comme le sommier électrique chez Tediber.
 

@@ -2,7 +2,7 @@
 title: "What is the best mattress for your back?"
 translationKey: "meilleur-matelas-dos"
 date: 2026-12-09T08:00:00+01:00
-lastmod: 2026-12-09T08:00:00+01:00
+lastmod: 2026-12-30T18:20:08+01:00
 description: "Best mattress for your back: Tediber, Emma, Slome and Bultex compared on support zones, firmness, price, trial period and warranty."
 categories: ["Comparisons", "Bedding"]
 tags: ["mattress for back", "mattress comparison", "Tediber", "Emma", "Slome", "Bultex"]
@@ -148,6 +148,8 @@ Pocket springs limit motion transfer from one sleeper to the other. The **Tedibe
 ## How to choose a mattress for your back without making a mistake
 
 The general criteria on [how to choose a mattress]({{< relref "blog/how-to-choose-a-mattress" >}}) apply: technology, firmness, size and terms of sale. For a sensitive back, a few points deserve particular attention.
+
+Replacing the mattress is not always necessary. If the current mattress is still in good condition but too firm, the comparison of the [best mattress topper]({{< relref "blog/best-mattress-topper" >}}) presents a less expensive solution. On a sagging mattress, however, a topper does not restore lost support.
 
 The bed base is part of the sleep system. A sagging base reduces the support of even the best mattress, and some warranties exclude certain types of base, such as electric bases at Tediber.
 
